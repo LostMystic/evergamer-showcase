@@ -1,121 +1,116 @@
 {
- "date": "2026-11-28",
- "total": 5918,
- "new": 46,
- "newAll": 117,
- "newAI": 36,
- "newEverGamer": 0,
+ "date": "2026-11-29",
+ "total": 5876,
+ "new": 44,
+ "newAll": 81,
+ "newAI": 30,
+ "newEverGamer": 1,
  "top": [
   {
-   "n": "2 Ship 2 Harkinian (2 Ship 2 Harkinian [Android])",
-   "u": "https://github.com/linkzenic/2ship2harkinian-Ports",
-   "d": "2 Ship 2 Harkinian for Android, iPhone, iPad, and Apple TV",
-   "s": 107,
-   "t": "decompilation",
-   "c": "2026-05-23"
+   "n": "Dune 2000 (OpenD2K)",
+   "u": "https://github.com/OpenD2K/opend2k",
+   "d": "Native open-source rebuild of Dune 2000 (1998) for macOS, Windows, Linux, Android and iOS — not OpenRA; needs your own game data",
+   "s": 237,
+   "t": "engine remake",
+   "ai": true,
+   "c": "2026-11-08"
+  },
+  {
+   "n": "Titanfall 1 (R1Delta)",
+   "u": "https://github.com/r1delta/r1delta",
+   "d": "Custom server framework for Titanfall 1 that allows hosting dedicated servers and loading mods.",
+   "s": 167,
+   "t": "engine remake",
+   "c": "2024-01-05"
+  },
+  {
+   "n": "Crash Bandicoot: The Wrath of Cortex (CrashWOC: NuWorld)",
+   "u": "https://github.com/denzi-gh/crashwoc-nuworld",
+   "d": "Native PC port of Crash Bandicoot: The Wrath of Cortex, built on its decompilation",
+   "s": 102,
+   "t": "engine remake",
+   "ai": true,
+   "c": "2026-10-14"
+  },
+  {
+   "n": "Times of Lore Lucid",
+   "u": "https://evergamer.com/game/times-of-lore-lucid-czxd",
+   "d": "A classic 1988 action-RPG, rebuilt to run in your browser, with modern controls and new places to explore.",
+   "t": "posted on EverGamer",
+   "eg": "https://evergamer.com/game/times-of-lore-lucid-czxd",
+   "c": "2026-11-28"
   },
   {
    "n": "R4: Ridge Racer Type 4 (RidgeRacerType4Recomp)",
-   "u": "https://github.com/tetrisgm/RidgeRacerType4Modernized",
+   "u": "https://github.com/RidgeRacerForever/RidgeRacerType4Modernized",
    "d": "R4: Ridge Racer Type 4 (USA) statically recompiled with psxrecomp + recomp-ui",
-   "s": 28,
+   "s": 33,
    "t": "recompilation",
    "c": "2026-09-26"
   },
   {
-   "n": "Azure Dreams",
-   "u": "https://github.com/PotionDweller/Azure-Dreams-HD-Recompilation",
-   "d": "Native Windows PC port of Azure Dreams (PS1) via static recompilation with psxrecomp: HD rendering, 16:9 widescreen, fast loading. Bring your own disc.",
-   "s": 7,
+   "n": "Street Rod Enhanced",
+   "u": "https://github.com/kylofon/streetrod-enhanced",
+   "d": "Street Rod (1989) on SDL3 with a smooth, high-resolution road view",
+   "s": 20,
+   "t": "engine remake",
+   "c": "2026-09-29"
+  },
+  {
+   "n": "Baroque",
+   "u": "https://github.com/goodshepherd23/Baroque-SaturnRecomp",
+   "d": "Play Baroque (Sega Saturn, 1998) natively on Windows via the SaturnRecomp runtime. Build-from-source kit: bring your own disc and BIOS.",
+   "s": 17,
    "t": "recompilation",
-   "ai": true,
-   "c": "2026-10-13"
-  },
-  {
-   "n": "Warframe-App",
-   "u": "https://github.com/Diskutabell/Warframe-App",
-   "d": "Warframe companion app for Linux and Windows: mastery and prime set tracking, relic values, syndicate standing, world timers, reward-screen prices and riven gra",
-   "s": 2,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-11-02"
-  },
-  {
-   "n": "vibelight-tizen-webrtc",
-   "u": "https://github.com/samirmartins/vibelight-tizen-webrtc",
-   "d": "Very experimental WebRTC game streaming from a Windows PC running VibeShine or Sunshine to Samsung Tizen TVs. Needs the TV widget and the Windows gateway.",
-   "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-11-25"
-  },
-  {
-   "n": "BeVI",
-   "u": "https://github.com/PainDe0Mie/BeVI",
-   "d": "NVIDIA: Run a good game ",
-   "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-11-27"
-  },
-  {
-   "n": "gemini-games",
-   "u": "https://github.com/vuhung16au/gemini-games",
-   "d": "Gemini Games — Unified hub of 15 local-first 2D & 3D web games (Vite, React, TypeScript, Three.js, Canvas 2D)",
-   "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-11-27"
-  },
-  {
-   "n": "TM22_PvP_Vibecode_Game",
-   "u": "https://github.com/maidat1402-cmd/TM22_PvP_Vibecode_Game",
-   "d": "Your go-to vibe-coded game for post-work relaxation.",
-   "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-11-19"
-  },
-  {
-   "n": "puzzlery",
-   "u": "https://github.com/Fernespinoza/puzzlery",
-   "d": "Puzzlery — an accessible daily logic suite powered by Simon Tatham's engines: all 40 classic logic puzzles for Android, with a daily puzzle, playlists, stats, a",
-   "s": 1,
-   "t": "AI-made game",
    "ai": true,
    "c": "2026-10-22"
   },
   {
-   "n": "Subnautica2-real-HWRT-restoration-mod",
-   "u": "https://github.com/Lightning999933/Subnautica2-real-HWRT-restoration-mod",
-   "d": "uses the base UE 5.7.4 engines shader files to restore the files that were removed from the game when the developers shipped",
+   "n": "PLAY-FOR-CALAICLUB",
+   "u": "https://github.com/Light-Prakash1708/PLAY-FOR-CALAICLUB",
+   "d": "A GAME FOR HACKATHON BY TEAM CATALYST MINDS",
    "s": 1,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-27"
+   "c": "2026-11-21"
   },
   {
-   "n": "sand-vac",
-   "u": "https://github.com/smyrna-pergamum/sand-vac",
-   "d": "Sand Vac: sand-picture + vacuum-cleaner puzzle game prototype (HTML5 canvas, Capacitor Android)",
+   "n": "gk1-recomp",
+   "u": "https://github.com/sp00nznet/gk1-recomp",
+   "d": "Static recompilation of Gabriel Knight: Sins of the Fathers (DOS CD, 1993): Sierra's SCI interpreter lifted to native code with pcrecomp",
    "s": 1,
+   "t": "recompilation",
+   "c": "2026-11-12"
+  },
+  {
+   "n": "wackywheels-recomp",
+   "u": "https://github.com/sp00nznet/wackywheels-recomp",
+   "d": "Static recompilation of Wacky Wheels (Beavis Soft / Apogee, DOS, 1994) to native code: the DOS/4G kart racer lifted to C with pcrecomp. It races.",
+   "s": 1,
+   "t": "recompilation",
+   "c": "2026-11-09"
+  },
+  {
+   "n": "heartmail-kingdom",
+   "u": "https://github.com/david-elias-marin-c/heartmail-kingdom",
+   "d": "Browser platformer about writing kind, empathetic emails. Pure HTML, CSS and JavaScript, no dependencies",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-27"
+   "c": "2026-11-29"
   },
   {
-   "n": "pop-time-run-relooped",
-   "u": "https://github.com/GMPranav/pop-time-run-relooped",
-   "d": "A native engine reimplementation port of the mobile game Prince of Persia: Time Run for PC and Android.",
-   "s": 1,
-   "t": "engine remake",
-   "c": "2026-11-03"
+   "n": "clankshire",
+   "u": "https://github.com/JonathanLauener/clankshire",
+   "d": "Your AI coding agents as characters in a walkable pixel world. A mod for the Herdr desktop app.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-11-10"
   }
  ],
  "sources": {
-  "awesome": 3202,
-  "github_search": 970,
-  "evergamer": 1996
+  "awesome": 3169,
+  "github_search": 958,
+  "evergamer": 1997
  },
  "history": [
   {
@@ -129,6 +124,12 @@
    "new": 46,
    "newAll": 117,
    "total": 5918
+  },
+  {
+   "date": "2026-11-29",
+   "new": 44,
+   "newAll": 81,
+   "total": 5876
   }
  ]
 }
