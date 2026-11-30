@@ -1,115 +1,117 @@
 {
- "date": "2026-11-29",
- "total": 5876,
- "new": 44,
- "newAll": 81,
- "newAI": 30,
- "newEverGamer": 1,
+ "date": "2026-11-30",
+ "total": 5875,
+ "new": 42,
+ "newAll": 91,
+ "newAI": 25,
+ "newEverGamer": 0,
  "top": [
   {
-   "n": "Dune 2000 (OpenD2K)",
-   "u": "https://github.com/OpenD2K/opend2k",
-   "d": "Native open-source rebuild of Dune 2000 (1998) for macOS, Windows, Linux, Android and iOS — not OpenRA; needs your own game data",
-   "s": 237,
+   "n": "Need for Speed: Most Wanted (MostWanted-Android)",
+   "u": "https://github.com/RanggaCasper/MostWanted-Android",
+   "d": "Unofficial native Android port of Need for Speed: Most Wanted (Xbox Black Edition). The x86 code is statically recompiled to C++ with XboxXBE-Recomp and built f",
+   "s": 460,
    "t": "engine remake",
    "ai": true,
-   "c": "2026-11-08"
+   "c": "2026-10-24"
   },
   {
-   "n": "Titanfall 1 (R1Delta)",
-   "u": "https://github.com/r1delta/r1delta",
-   "d": "Custom server framework for Titanfall 1 that allows hosting dedicated servers and loading mods.",
-   "s": 167,
-   "t": "engine remake",
-   "c": "2024-01-05"
-  },
-  {
-   "n": "Crash Bandicoot: The Wrath of Cortex (CrashWOC: NuWorld)",
-   "u": "https://github.com/denzi-gh/crashwoc-nuworld",
-   "d": "Native PC port of Crash Bandicoot: The Wrath of Cortex, built on its decompilation",
-   "s": 102,
+   "n": "Dark Souls Remastered (dsr-native)",
+   "u": "https://github.com/kvse/dsr-native",
+   "d": "Static Recompilation of Dark Souls Remastered for Nintendo Switch on Android.",
+   "s": 213,
    "t": "engine remake",
    "ai": true,
-   "c": "2026-10-14"
+   "c": "2026-11-04"
   },
   {
-   "n": "Times of Lore Lucid",
-   "u": "https://evergamer.com/game/times-of-lore-lucid-czxd",
-   "d": "A classic 1988 action-RPG, rebuilt to run in your browser, with modern controls and new places to explore.",
-   "t": "posted on EverGamer",
-   "eg": "https://evergamer.com/game/times-of-lore-lucid-czxd",
-   "c": "2026-11-28"
+   "n": "The Sims 2 (NeoTS2)",
+   "u": "https://github.com/Asli-s/NeoTS2",
+   "d": "A 64-bit engine for The Sims 2 that runs on your own copy of the game.",
+   "s": 122,
+   "t": "engine remake",
+   "ai": true,
+   "c": "2026-10-09"
   },
   {
-   "n": "R4: Ridge Racer Type 4 (RidgeRacerType4Recomp)",
-   "u": "https://github.com/RidgeRacerForever/RidgeRacerType4Modernized",
-   "d": "R4: Ridge Racer Type 4 (USA) statically recompiled with psxrecomp + recomp-ui",
-   "s": 33,
-   "t": "recompilation",
-   "c": "2026-09-26"
-  },
-  {
-   "n": "Street Rod Enhanced",
-   "u": "https://github.com/kylofon/streetrod-enhanced",
-   "d": "Street Rod (1989) on SDL3 with a smooth, high-resolution road view",
+   "n": "FnQL",
+   "u": "https://github.com/themuffinator/FnQL",
+   "d": "FnQL • Fappin' QUAKE LIVE • Modernized sourceport for QuakeLive • Clean room implementation",
    "s": 20,
    "t": "engine remake",
-   "c": "2026-09-29"
+   "c": "2026-06-23"
   },
   {
-   "n": "Baroque",
-   "u": "https://github.com/goodshepherd23/Baroque-SaturnRecomp",
-   "d": "Play Baroque (Sega Saturn, 1998) natively on Windows via the SaturnRecomp runtime. Build-from-source kit: bring your own disc and BIOS.",
-   "s": 17,
-   "t": "recompilation",
+   "n": "Conker's Bad Fur Day",
+   "u": "https://github.com/sholdee/conker-decomp",
+   "d": "Byte-matching decompilation of Conker's Bad Fur Day (N64, US)",
+   "s": 20,
+   "t": "decompilation",
+   "c": "2026-11-25"
+  },
+  {
+   "n": "007: Nightfire",
+   "u": "https://github.com/YodaMMM/NightfirePort",
+   "d": "Nightfire Rust: a native Windows PC port of 007: Nightfire (PS2), written in Rust",
+   "s": 19,
+   "t": "engine remake",
    "ai": true,
-   "c": "2026-10-22"
+   "c": "2026-10-09"
   },
   {
-   "n": "PLAY-FOR-CALAICLUB",
-   "u": "https://github.com/Light-Prakash1708/PLAY-FOR-CALAICLUB",
-   "d": "A GAME FOR HACKATHON BY TEAM CATALYST MINDS",
-   "s": 1,
+   "n": "QEngine",
+   "u": "https://github.com/Quorx0028/QEngine",
+   "d": "Ultra-lightweight Rust/WASM + WebGL2 universal 2D/3D engine for browser games, interactive 3D viewers, and rich web experiences",
+   "s": 3,
    "t": "AI-made game",
    "ai": true,
    "c": "2026-11-21"
   },
   {
-   "n": "gk1-recomp",
-   "u": "https://github.com/sp00nznet/gk1-recomp",
-   "d": "Static recompilation of Gabriel Knight: Sins of the Fathers (DOS CD, 1993): Sierra's SCI interpreter lifted to native code with pcrecomp",
-   "s": 1,
+   "n": "tribes2-recomp",
+   "u": "https://github.com/sp00nznet/tribes2-recomp",
+   "d": "Static recompilation of Tribes 2 (2001, Torque engine) to native C on pcrecomp",
+   "s": 3,
    "t": "recompilation",
-   "c": "2026-11-12"
+   "c": "2026-11-11"
   },
   {
-   "n": "wackywheels-recomp",
-   "u": "https://github.com/sp00nznet/wackywheels-recomp",
-   "d": "Static recompilation of Wacky Wheels (Beavis Soft / Apogee, DOS, 1994) to native code: the DOS/4G kart racer lifted to C with pcrecomp. It races.",
+   "n": "soundpad-linux",
+   "u": "https://github.com/Konzumik/soundpad-linux",
+   "d": "Native soundboard and voice changer for Linux (Rust): a virtual microphone for Discord and games, voice effects, RNNoise, global hotkeys, instant replay",
    "s": 1,
-   "t": "recompilation",
-   "c": "2026-11-09"
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-10-18"
   },
   {
-   "n": "heartmail-kingdom",
-   "u": "https://github.com/david-elias-marin-c/heartmail-kingdom",
-   "d": "Browser platformer about writing kind, empathetic emails. Pure HTML, CSS and JavaScript, no dependencies",
+   "n": "StuntRacer2000-in-C",
+   "u": "https://github.com/dpt/StuntRacer2000-in-C",
+   "d": "Reimplementation of the Acorn Archimedes game Stunt Racer 2000 in portable C99, with an SDL3 host. Needs your own copy of the game.",
+   "s": 1,
+   "t": "engine remake",
+   "c": "2026-11-30"
+  },
+  {
+   "n": "rich-pickings",
+   "u": "https://github.com/saturadev/rich-pickings",
+   "d": "Rob the rich, invest like them, make a million by dawn: a pickpocket clicker with a heat meter. Made with Satura Space",
    "t": "AI-made game",
    "ai": true,
    "c": "2026-11-29"
   },
   {
-   "n": "clankshire",
-   "u": "https://github.com/JonathanLauener/clankshire",
-   "d": "Your AI coding agents as characters in a walkable pixel world. A mod for the Herdr desktop app.",
+   "n": "night-raid",
+   "u": "https://github.com/wizzard262/night-raid",
+   "d": "Turn-based stealth game in the browser: four commandos raid a radar post at night (three.js)",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-10"
+   "c": "2026-11-30"
   }
  ],
  "sources": {
-  "awesome": 3169,
-  "github_search": 958,
+  "awesome": 3176,
+  "github_search": 948,
   "evergamer": 1997
  },
  "history": [
@@ -130,6 +132,12 @@
    "new": 44,
    "newAll": 81,
    "total": 5876
+  },
+  {
+   "date": "2026-11-30",
+   "new": 42,
+   "newAll": 91,
+   "total": 5875
   }
  ]
 }
