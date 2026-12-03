@@ -1,110 +1,115 @@
 {
- "date": "2026-12-01",
- "total": 5930,
- "new": 71,
- "newAll": 168,
- "newAI": 47,
+ "date": "2026-12-03",
+ "total": 5932,
+ "new": 49,
+ "newAll": 82,
+ "newAI": 36,
  "newEverGamer": 0,
  "top": [
   {
-   "n": "awesome-fable-5.2",
-   "u": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-   "d": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 273 live works (every link checked) + 161 video demos, each with a GIF p",
-   "s": 1725,
+   "n": "BattleTech-UCU",
+   "u": "https://github.com/BATTLETECH-Unofficial-Community-Update/BattleTech-UCU",
+   "d": "An unofficial update to the 2018 HBS / Paradox BATTLETECH game.",
+   "s": 55,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-10"
+   "c": "2026-11-07"
   },
   {
-   "n": "Fallout: New Vegas (NVForever)",
-   "u": "https://github.com/LootJunkieAzza/NVForever",
-   "d": "NVForever Rebuilt New Vegas Game Engine in Rust",
-   "s": 245,
-   "t": "engine remake",
+   "n": "magic-taskbar-village",
+   "u": "https://github.com/zevill1337/magic-taskbar-village",
+   "d": "Magic Taskbar Village — Cozy living pixel village on your Windows taskbar",
+   "s": 8,
+   "t": "AI-made game",
    "ai": true,
-   "c": "2026-10-06"
+   "c": "2026-12-02"
   },
   {
-   "n": "The Elder Scrolls II: Daggerfall (daggerfall-unity-android)",
-   "u": "https://github.com/Vwing/daggerfall-unity-android",
-   "d": "Open source recreation of Daggerfall in the Unity engine, ported to Android",
-   "s": 176,
-   "t": "engine remake",
-   "c": "2019-08-26"
+   "n": "pcfsite-source",
+   "u": "https://github.com/nuvolacat/pcfsite-source",
+   "d": "PCF 4.0–2001 recompilados estáticamente de x86 a C (Ghidra + Capstone) sobre una plataforma propia que reimplementa Windows 98, MS-DOS y DirectX en C++/SDL3. Na",
+   "s": 8,
+   "t": "recompilation",
+   "c": "2026-10-19"
   },
   {
-   "n": "Gran Turismo 4 (GT4 Revisited)",
-   "u": "https://github.com/matt-pulsipher/GT4-revisited",
-   "d": "Gran Turismo 4 engine reimplementation on GT3 Revisited's engine (bring your own disc)",
-   "s": 173,
-   "t": "engine remake",
-   "ai": true,
-   "c": "2026-11-23"
-  },
-  {
-   "n": "Golden Sun (alchemy)",
-   "u": "https://github.com/PascalPixel/alchemy",
-   "d": "The Alchemy project is a reconstruction of the source code of Golden Sun (2001) and Golden Sun: The Lost Age (2002), developed by Camelot Software Planning.",
-   "s": 152,
-   "t": "decompilation",
-   "c": "2026-07-17"
-  },
-  {
-   "n": "Dragon Ball Z: Budokai Tenkaichi 4",
-   "u": "https://github.com/NauTaro/-Stopped-DBZ-BT4-Tag-Team-Decomp",
-   "d": "Dragon Ball Z: Budokai Tenkaichi 4 Decomp for Windows, Linux and macOS. Based on Tenkaichi3Decomp!",
-   "s": 142,
-   "t": "engine remake",
-   "c": "2026-10-23"
-  },
-  {
-   "n": "MediEvil (MediEvil Dan’s Revival)",
-   "u": "https://github.com/BevelTipDrip/medievil-dans-revival",
-   "d": "This is a port for the 2019 MediEvil Remake. The goal of this project is to optimize performance to the highest degree possible. The project can currently excee",
-   "s": 106,
-   "t": "engine remake",
-   "ai": true,
-   "c": "2026-10-18"
-  },
-  {
-   "n": "Minecraft: Java Edition (Horizon Android)",
-   "u": "https://github.com/GoyDevv/Horizon-Android",
-   "d": "Unofficial Horizon Android port: Rust Minecraft 26.3, Vulkan, editable touch controls and native .hmod mods.",
-   "s": 103,
-   "t": "engine remake",
-   "ai": true,
+   "n": "Robotron64Recompiled",
+   "u": "https://github.com/MGZeroes/Robotron64Recompiled",
+   "d": "Native port of Robotron 64 (N64) for Windows, Linux and Android, built with N64: Recompiled. Bring your own ROM.",
+   "s": 6,
+   "t": "recompilation",
    "c": "2026-11-02"
   },
   {
-   "n": "Disney's Aladdin (SNES) (Aladdin (SNES) decompilation)",
-   "u": "https://github.com/jeff-strutb/aladdinsvhc",
-   "d": "Disney's Aladdin for Super Nintendo: bit-exact decompilation",
-   "s": 59,
-   "t": "decompilation",
-   "c": "2026-10-29"
-  },
-  {
-   "n": "Planet Harriers (Planet Harriers - Recomp)",
-   "u": "https://github.com/PocketLucho/Planet-Harriers---Recompilation",
-   "s": 44,
-   "t": "recompilation",
-   "c": "2026-11-14"
-  },
-  {
-   "n": "Ridge Racer Type 4 (Ridge Racer Type 4 PC Port)",
-   "u": "https://github.com/khasinski/ridge-racer-type-4-pc",
-   "d": "Native PC port of Ridge Racer Type 4 (PS1), built on the matching decompilation and PsyZ",
-   "s": 38,
-   "t": "source port",
+   "n": "svrljig-auto-theft",
+   "u": "https://github.com/comanjoni/svrljig-auto-theft",
+   "d": "Open-source browser driving game set in the real streets of Svrljig, Serbia.",
+   "s": 3,
+   "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-11"
+   "c": "2026-12-01"
   },
   {
-   "n": "Virtua Tennis (VIRTUA TENNIS - RECOMP)",
-   "u": "https://github.com/PocketLucho/Virtua-Tennis---Recompilation",
-   "s": 29,
-   "t": "recompilation",
-   "c": "2026-11-07"
+   "n": "live-unreal-viewport-for-maya",
+   "u": "https://github.com/5hyuns/live-unreal-viewport-for-maya",
+   "d": "Your Maya viewport, rendered live by Unreal Engine. (Maya 2026 · Unreal Engine 5.4)",
+   "s": 3,
+   "t": "remake",
+   "c": "2026-11-25"
+  },
+  {
+   "n": "star-fracture",
+   "u": "https://github.com/erhaym/star-fracture",
+   "d": "A vibe-coded retro spaceflight sandbox built in C with SDL2.",
+   "s": 2,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-01"
+  },
+  {
+   "n": "fandom-pulse",
+   "u": "https://github.com/alpdemironder/fandom-pulse",
+   "d": "a vibe coded game but i hope u like it",
+   "s": 1,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-11-30"
+  },
+  {
+   "n": "meowffice",
+   "u": "https://github.com/homofuturuslab/meowffice",
+   "d": "A pixel-art office for your tmux coding agents (Claude Code, agy, Codex, opencode)",
+   "s": 1,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-11-30"
+  },
+  {
+   "n": "codemark",
+   "u": "https://github.com/Sukonik/codemark",
+   "d": "CODEMARK Create your identity. Build your legacy. Shape your world. --- CODEMARK is an open-world RPG designed to evolve into an MMORPG where players establish ",
+   "s": 1,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-01"
+  },
+  {
+   "n": "ai-song-guessr",
+   "u": "https://github.com/ALeandro08/ai-song-guessr",
+   "d": "A vibe-coded music guessing game.",
+   "s": 1,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-02"
+  },
+  {
+   "n": "vibecoding-app-store",
+   "u": "https://github.com/pengqianhan/vibecoding-app-store",
+   "d": "A tactile, zero-build open-source showcase for vibecoded web apps, 3D worlds, and indie games.",
+   "s": 1,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-02"
   }
  ],
  "sources": {
@@ -142,6 +147,12 @@
    "new": 71,
    "newAll": 168,
    "total": 5930
+  },
+  {
+   "date": "2026-12-03",
+   "new": 49,
+   "newAll": 82,
+   "total": 5932
   }
  ]
 }
