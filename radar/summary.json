@@ -1,121 +1,112 @@
 {
- "date": "2026-12-03",
- "total": 5932,
- "new": 49,
- "newAll": 82,
- "newAI": 36,
- "newEverGamer": 0,
+ "date": "2026-12-04",
+ "total": 5918,
+ "new": 31,
+ "newAll": 61,
+ "newAI": 22,
+ "newEverGamer": 2,
  "top": [
   {
-   "n": "BattleTech-UCU",
-   "u": "https://github.com/BATTLETECH-Unofficial-Community-Update/BattleTech-UCU",
-   "d": "An unofficial update to the 2018 HBS / Paradox BATTLETECH game.",
-   "s": 55,
+   "n": "Prey (PreyVR)",
+   "u": "https://github.com/Team-Beef-Studios/PreyVR",
+   "d": "PreyVR based on a combination of the excellent projects created by opensource community",
+   "s": 128,
+   "t": "engine remake",
+   "c": "2022-12-20"
+  },
+  {
+   "n": "Soldier of Fortune (openMERC)",
+   "u": "https://github.com/sidreshot/openMERC",
+   "d": "Open-source (GPL v2) engine for Soldier of Fortune (2000): clean-room, Yamagi Quake II based. Bring your own licensed copy.",
+   "s": 104,
+   "t": "source port",
+   "ai": true,
+   "c": "2026-10-25"
+  },
+  {
+   "n": "Legatum",
+   "u": "https://evergamer.com/game/x-legatum",
+   "d": "A free, open-source historical 4X in the tradition of Civilization, played in your browser.",
+   "t": "inspired by a classic",
+   "eg": "https://evergamer.com/game/x-legatum"
+  },
+  {
+   "n": "Times of Lore Lucid",
+   "u": "https://github.com/LostMystic/times-of-lore-lucid/releases/latest",
+   "d": "A classic 1988 action-RPG, rebuilt to run in your browser, with modern controls and new places to explore.",
+   "t": "posted on EverGamer",
+   "eg": "https://evergamer.com/game/times-of-lore-lucid-czxd",
+   "c": "2026-12-03"
+  },
+  {
+   "n": "NXT-Retro-Music",
+   "u": "https://github.com/SpringThong/NXT-Retro-Music",
+   "s": 5,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-07"
+   "c": "2026-10-20"
   },
   {
-   "n": "magic-taskbar-village",
-   "u": "https://github.com/zevill1337/magic-taskbar-village",
-   "d": "Magic Taskbar Village — Cozy living pixel village on your Windows taskbar",
-   "s": 8,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-02"
-  },
-  {
-   "n": "pcfsite-source",
-   "u": "https://github.com/nuvolacat/pcfsite-source",
-   "d": "PCF 4.0–2001 recompilados estáticamente de x86 a C (Ghidra + Capstone) sobre una plataforma propia que reimplementa Windows 98, MS-DOS y DirectX en C++/SDL3. Na",
-   "s": 8,
-   "t": "recompilation",
-   "c": "2026-10-19"
-  },
-  {
-   "n": "Robotron64Recompiled",
-   "u": "https://github.com/MGZeroes/Robotron64Recompiled",
-   "d": "Native port of Robotron 64 (N64) for Windows, Linux and Android, built with N64: Recompiled. Bring your own ROM.",
-   "s": 6,
-   "t": "recompilation",
-   "c": "2026-11-02"
-  },
-  {
-   "n": "svrljig-auto-theft",
-   "u": "https://github.com/comanjoni/svrljig-auto-theft",
-   "d": "Open-source browser driving game set in the real streets of Svrljig, Serbia.",
-   "s": 3,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-01"
-  },
-  {
-   "n": "live-unreal-viewport-for-maya",
-   "u": "https://github.com/5hyuns/live-unreal-viewport-for-maya",
-   "d": "Your Maya viewport, rendered live by Unreal Engine. (Maya 2026 · Unreal Engine 5.4)",
+   "n": "C2RS-Hunter-Engine",
+   "u": "https://github.com/isaiahboland-dotcom/C2RS-Hunter-Engine",
+   "d": "A rust re-write of Carnivores 2 that also supports Carnivores Ice Age and the mods/addons created by the community for the different engines including MEE and t",
    "s": 3,
    "t": "remake",
-   "c": "2026-11-25"
+   "c": "2026-10-29"
   },
   {
-   "n": "star-fracture",
-   "u": "https://github.com/erhaym/star-fracture",
-   "d": "A vibe-coded retro spaceflight sandbox built in C with SDL2.",
+   "n": "3ds-chess",
+   "u": "https://github.com/Perrodevs/3ds-chess",
+   "d": "Offline pixel-art chess for Nintendo 3DS. Native C++17 engine, dual-screen controls, AI rivals, independent profiles and training.",
    "s": 2,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-01"
+   "c": "2026-11-18"
   },
   {
-   "n": "fandom-pulse",
-   "u": "https://github.com/alpdemironder/fandom-pulse",
-   "d": "a vibe coded game but i hope u like it",
-   "s": 1,
+   "n": "donggrae-game",
+   "u": "https://github.com/n837/donggrae-game",
+   "d": "동양미래대학교 캐릭터 '동그래'와 캠퍼스와 학과를 알아가는 선택형 이야기 게임 (AI 공모전 바이브 코딩 출품작)",
    "t": "AI-made game",
    "ai": true,
    "c": "2026-11-30"
   },
   {
-   "n": "meowffice",
-   "u": "https://github.com/homofuturuslab/meowffice",
-   "d": "A pixel-art office for your tmux coding agents (Claude Code, agy, Codex, opencode)",
-   "s": 1,
+   "n": "summer-rewritten",
+   "u": "https://github.com/cryptowluha/summer-rewritten",
+   "d": "A tiny pixel-art visual novel that remembers you. Made with Claude Code. Play it in your browser.",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-30"
+   "c": "2026-12-03"
   },
   {
-   "n": "codemark",
-   "u": "https://github.com/Sukonik/codemark",
-   "d": "CODEMARK Create your identity. Build your legacy. Shape your world. --- CODEMARK is an open-world RPG designed to evolve into an MMORPG where players establish ",
-   "s": 1,
+   "n": "toddler-arcade",
+   "u": "https://github.com/cmattoon/toddler-arcade",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-01"
+   "c": "2026-11-21"
   },
   {
-   "n": "ai-song-guessr",
-   "u": "https://github.com/ALeandro08/ai-song-guessr",
-   "d": "A vibe-coded music guessing game.",
-   "s": 1,
+   "n": "Sunerhegy",
+   "u": "https://github.com/Sunerhegy/Sunerhegy",
+   "d": "Don't play, manage your games. Profile README.",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-02"
+   "c": "2026-12-03"
   },
   {
-   "n": "vibecoding-app-store",
-   "u": "https://github.com/pengqianhan/vibecoding-app-store",
-   "d": "A tactile, zero-build open-source showcase for vibecoded web apps, 3D worlds, and indie games.",
-   "s": 1,
+   "n": "another_adventure",
+   "u": "https://github.com/timkoh97/another_adventure",
+   "d": "A vibe-coded RPG game based on an idea of road-tripping from London to Singapore IRL.",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-02"
+   "c": "2026-12-03"
   }
  ],
  "sources": {
-  "awesome": 3229,
-  "github_search": 943,
-  "evergamer": 1997
+  "awesome": 3222,
+  "github_search": 929,
+  "evergamer": 1998
  },
  "history": [
   {
@@ -153,6 +144,12 @@
    "new": 49,
    "newAll": 82,
    "total": 5932
+  },
+  {
+   "date": "2026-12-04",
+   "new": 31,
+   "newAll": 61,
+   "total": 5918
   }
  ]
 }
