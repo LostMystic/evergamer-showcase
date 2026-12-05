@@ -1,111 +1,115 @@
 {
- "date": "2026-12-04",
- "total": 5918,
- "new": 31,
- "newAll": 61,
- "newAI": 22,
- "newEverGamer": 2,
+ "date": "2026-12-05",
+ "total": 5935,
+ "new": 67,
+ "newAll": 112,
+ "newAI": 40,
+ "newEverGamer": 0,
  "top": [
   {
-   "n": "Prey (PreyVR)",
-   "u": "https://github.com/Team-Beef-Studios/PreyVR",
-   "d": "PreyVR based on a combination of the excellent projects created by opensource community",
-   "s": 128,
+   "n": "The Sims 1 (FreeSims)",
+   "u": "https://github.com/francot514/FreeSims",
+   "d": "Open source engine used for The Sims",
+   "s": 348,
    "t": "engine remake",
-   "c": "2022-12-20"
+   "c": "2015-12-23"
   },
   {
-   "n": "Soldier of Fortune (openMERC)",
-   "u": "https://github.com/sidreshot/openMERC",
-   "d": "Open-source (GPL v2) engine for Soldier of Fortune (2000): clean-room, Yamagi Quake II based. Bring your own licensed copy.",
-   "s": 104,
+   "n": "Quake III Arena (Quake III Arena Kenny Edition)",
+   "u": "https://github.com/kennyalive/Quake-III-Arena-Kenny-Edition",
+   "d": "The cradle of Quake III Arena",
+   "s": 333,
    "t": "source port",
+   "c": "2014-05-09"
+  },
+  {
+   "n": "Myst Online: Uru Live (Plasma)",
+   "u": "https://github.com/H-uru/Plasma",
+   "d": "Cyan Worlds's Plasma game engine",
+   "s": 237,
+   "t": "engine remake",
+   "c": "2011-04-06"
+  },
+  {
+   "n": "Perfect Dark (Perfect Dark VR)",
+   "u": "https://github.com/Alex-LeTux/perfect_dark_VR",
+   "d": "PCVR and Standalone Meta Quest VR port!! Work in progress port of n64decomp/perfect_dark to modern platforms",
+   "s": 192,
+   "t": "engine remake",
    "ai": true,
-   "c": "2026-10-25"
+   "c": "2026-02-01"
   },
   {
-   "n": "Legatum",
-   "u": "https://evergamer.com/game/x-legatum",
-   "d": "A free, open-source historical 4X in the tradition of Civilization, played in your browser.",
-   "t": "inspired by a classic",
-   "eg": "https://evergamer.com/game/x-legatum"
-  },
-  {
-   "n": "Times of Lore Lucid",
-   "u": "https://github.com/LostMystic/times-of-lore-lucid/releases/latest",
-   "d": "A classic 1988 action-RPG, rebuilt to run in your browser, with modern controls and new places to explore.",
-   "t": "posted on EverGamer",
-   "eg": "https://evergamer.com/game/times-of-lore-lucid-czxd",
-   "c": "2026-12-03"
-  },
-  {
-   "n": "NXT-Retro-Music",
-   "u": "https://github.com/SpringThong/NXT-Retro-Music",
-   "s": 5,
-   "t": "AI-made game",
+   "n": "Fallout 2 (Fallout 2: Community Engine)",
+   "u": "https://github.com/fallout2-ce/fallout2-ce",
+   "d": "Classic Fallout for modern operating systems",
+   "s": 180,
+   "t": "engine remake",
    "ai": true,
-   "c": "2026-10-20"
+   "c": "2024-05-07"
   },
   {
-   "n": "C2RS-Hunter-Engine",
-   "u": "https://github.com/isaiahboland-dotcom/C2RS-Hunter-Engine",
-   "d": "A rust re-write of Carnivores 2 that also supports Carnivores Ice Age and the mods/addons created by the community for the different engines including MEE and t",
-   "s": 3,
-   "t": "remake",
-   "c": "2026-10-29"
+   "n": "Abuse (Abuse (SDL2))",
+   "u": "https://github.com/Xenoveritas/abuse",
+   "d": "Abuse SDL port originally from Crack-Dot-Com and released into the public domain",
+   "s": 173,
+   "t": "source port",
+   "c": "2014-06-20"
   },
   {
-   "n": "3ds-chess",
-   "u": "https://github.com/Perrodevs/3ds-chess",
-   "d": "Offline pixel-art chess for Nintendo 3DS. Native C++17 engine, dual-screen controls, AI rivals, independent profiles and training.",
-   "s": 2,
+   "n": "Spelunky Classic (Spelunky-PSP)",
+   "u": "https://github.com/dbeef/spelunky-psp",
+   "d": "Spelunky remake for Sony PSP.",
+   "s": 160,
+   "t": "engine remake",
+   "c": "2019-02-23"
+  },
+  {
+   "n": "q2repro",
+   "u": "https://github.com/Paril/q2repro",
+   "d": "Enhanced Quake 2 client and server focused on multiplayer",
+   "s": 70,
+   "t": "engine remake",
+   "c": "2023-10-10"
+  },
+  {
+   "n": "voxel-flight",
+   "u": "https://github.com/lewtheegg/voxel-flight",
+   "d": "An endless procedural voxel flight sim on a 64x64 OLED and an ESP32-C3 SuperMini. Vibe coded with Claude as a hardware stress test.",
+   "s": 42,
    "t": "AI-made game",
    "ai": true,
    "c": "2026-11-18"
   },
   {
-   "n": "donggrae-game",
-   "u": "https://github.com/n837/donggrae-game",
-   "d": "동양미래대학교 캐릭터 '동그래'와 캠퍼스와 학과를 알아가는 선택형 이야기 게임 (AI 공모전 바이브 코딩 출품작)",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-11-30"
+   "n": "vril-engoine",
+   "u": "https://github.com/nzp-team/vril-engine",
+   "d": "The Nazi Zombies: Portable engine. Powered by Vril'Ya technology.",
+   "s": 35,
+   "t": "engine remake",
+   "c": "2022-02-08"
   },
   {
-   "n": "summer-rewritten",
-   "u": "https://github.com/cryptowluha/summer-rewritten",
-   "d": "A tiny pixel-art visual novel that remembers you. Made with Claude Code. Play it in your browser.",
-   "t": "AI-made game",
+   "n": "1080° Snowboarding",
+   "u": "https://github.com/thebradshaw/1080-Snowboarding-decomp",
+   "d": "Creating the highest fidelity remaster of 1080 Snowboarding",
+   "s": 32,
+   "t": "recompilation",
    "ai": true,
-   "c": "2026-12-03"
+   "c": "2026-10-20"
   },
   {
-   "n": "toddler-arcade",
-   "u": "https://github.com/cmattoon/toddler-arcade",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-11-21"
-  },
-  {
-   "n": "Sunerhegy",
-   "u": "https://github.com/Sunerhegy/Sunerhegy",
-   "d": "Don't play, manage your games. Profile README.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-03"
-  },
-  {
-   "n": "another_adventure",
-   "u": "https://github.com/timkoh97/another_adventure",
-   "d": "A vibe-coded RPG game based on an idea of road-tripping from London to Singapore IRL.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-03"
+   "n": "Magic Balls",
+   "u": "https://github.com/turican0/MagicBalls",
+   "d": "Rewrite game Magic Carpet 2 with Engine GODOT and REMC2 engine REMC2",
+   "s": 27,
+   "t": "engine remake",
+   "c": "2025-11-30"
   }
  ],
  "sources": {
-  "awesome": 3222,
-  "github_search": 929,
+  "awesome": 3230,
+  "github_search": 933,
   "evergamer": 1998
  },
  "history": [
@@ -150,6 +154,12 @@
    "new": 31,
    "newAll": 61,
    "total": 5918
+  },
+  {
+   "date": "2026-12-05",
+   "new": 67,
+   "newAll": 112,
+   "total": 5935
   }
  ]
 }
