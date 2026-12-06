@@ -1,114 +1,118 @@
 {
- "date": "2026-12-05",
- "total": 5935,
- "new": 67,
- "newAll": 112,
- "newAI": 40,
+ "date": "2026-12-06",
+ "total": 5929,
+ "new": 43,
+ "newAll": 81,
+ "newAI": 29,
  "newEverGamer": 0,
  "top": [
   {
-   "n": "The Sims 1 (FreeSims)",
-   "u": "https://github.com/francot514/FreeSims",
-   "d": "Open source engine used for The Sims",
-   "s": 348,
-   "t": "engine remake",
-   "c": "2015-12-23"
-  },
-  {
-   "n": "Quake III Arena (Quake III Arena Kenny Edition)",
-   "u": "https://github.com/kennyalive/Quake-III-Arena-Kenny-Edition",
-   "d": "The cradle of Quake III Arena",
-   "s": 333,
+   "n": "Liero",
+   "u": "https://github.com/gliptic/liero",
+   "d": "liero is a PC port of Liero that allows for total conversions using its tctool.",
+   "s": 290,
    "t": "source port",
-   "c": "2014-05-09"
+   "c": "2014-07-18"
   },
   {
-   "n": "Myst Online: Uru Live (Plasma)",
-   "u": "https://github.com/H-uru/Plasma",
-   "d": "Cyan Worlds's Plasma game engine",
-   "s": 237,
+   "n": "Prince of Persia (MININIM)",
+   "u": "https://github.com/oitofelix/mininim",
+   "d": "The Advanced Prince of Persia Engine (a childhood dream)",
+   "s": 142,
    "t": "engine remake",
-   "c": "2011-04-06"
+   "c": "2015-10-27"
   },
   {
-   "n": "Perfect Dark (Perfect Dark VR)",
-   "u": "https://github.com/Alex-LeTux/perfect_dark_VR",
-   "d": "PCVR and Standalone Meta Quest VR port!! Work in progress port of n64decomp/perfect_dark to modern platforms",
-   "s": 192,
-   "t": "engine remake",
-   "ai": true,
-   "c": "2026-02-01"
-  },
-  {
-   "n": "Fallout 2 (Fallout 2: Community Engine)",
-   "u": "https://github.com/fallout2-ce/fallout2-ce",
-   "d": "Classic Fallout for modern operating systems",
-   "s": 180,
-   "t": "engine remake",
-   "ai": true,
-   "c": "2024-05-07"
-  },
-  {
-   "n": "Abuse (Abuse (SDL2))",
-   "u": "https://github.com/Xenoveritas/abuse",
-   "d": "Abuse SDL port originally from Crack-Dot-Com and released into the public domain",
-   "s": 173,
+   "n": "Drug Wars (Dope Wars)",
+   "u": "https://github.com/benmwebb/dopewars",
+   "d": "Game simulating the life of a drug dealer in  New York",
+   "s": 120,
    "t": "source port",
-   "c": "2014-06-20"
-  },
-  {
-   "n": "Spelunky Classic (Spelunky-PSP)",
-   "u": "https://github.com/dbeef/spelunky-psp",
-   "d": "Spelunky remake for Sony PSP.",
-   "s": 160,
-   "t": "engine remake",
-   "c": "2019-02-23"
-  },
-  {
-   "n": "q2repro",
-   "u": "https://github.com/Paril/q2repro",
-   "d": "Enhanced Quake 2 client and server focused on multiplayer",
-   "s": 70,
-   "t": "engine remake",
-   "c": "2023-10-10"
-  },
-  {
-   "n": "voxel-flight",
-   "u": "https://github.com/lewtheegg/voxel-flight",
-   "d": "An endless procedural voxel flight sim on a 64x64 OLED and an ESP32-C3 SuperMini. Vibe coded with Claude as a hardware stress test.",
-   "s": 42,
-   "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-18"
+   "c": "2015-03-24"
   },
   {
-   "n": "vril-engoine",
-   "u": "https://github.com/nzp-team/vril-engine",
-   "d": "The Nazi Zombies: Portable engine. Powered by Vril'Ya technology.",
-   "s": 35,
-   "t": "engine remake",
-   "c": "2022-02-08"
-  },
-  {
-   "n": "1080° Snowboarding",
-   "u": "https://github.com/thebradshaw/1080-Snowboarding-decomp",
-   "d": "Creating the highest fidelity remaster of 1080 Snowboarding",
-   "s": 32,
+   "n": "DoDonPachi",
+   "u": "https://github.com/CapsLock4284/DoDonPachi-Recomp",
+   "d": "Recomp of DoDonPachi from the Arcade to C",
+   "s": 43,
    "t": "recompilation",
    "ai": true,
-   "c": "2026-10-20"
+   "c": "2026-11-15"
   },
   {
-   "n": "Magic Balls",
-   "u": "https://github.com/turican0/MagicBalls",
-   "d": "Rewrite game Magic Carpet 2 with Engine GODOT and REMC2 engine REMC2",
-   "s": 27,
+   "n": "Dead or Alive Xtreme 3 Scarlet",
+   "u": "https://github.com/negroISO/doax3-scarlet-pc",
+   "d": "Experimental DOAX3 Scarlet CUSA14173 1.08 Windows/Vulkan source port. Bring your own game data; optional NR, no frame generation.",
+   "s": 20,
    "t": "engine remake",
-   "c": "2025-11-30"
+   "ai": true,
+   "c": "2026-10-26"
+  },
+  {
+   "n": "Game-Anything",
+   "u": "https://github.com/HKUDS/Game-Anything",
+   "d": "Game-Anything: Play Games. Learn Anything",
+   "s": 12,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-06"
+  },
+  {
+   "n": "Crash Bandicoot 2: Cortex Strikes Back",
+   "u": "https://github.com/ignzio/CB2-Online",
+   "d": "CB2-Online: Crash Bandicoot 2 (PS1) PC port with online multiplayer inside the original game. Bring your own game files.",
+   "s": 9,
+   "t": "engine remake",
+   "ai": true,
+   "c": "2026-10-24"
+  },
+  {
+   "n": "Outrun-Online-Arcade-XBLA-PC-Recomp",
+   "u": "https://github.com/CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp",
+   "d": "Native Windows PC recompilation of OutRun Online Arcade (Xbox 360/XBLA) using ReXGlue. Requires your own copy.",
+   "s": 5,
+   "t": "recompilation",
+   "c": "2026-11-06"
+  },
+  {
+   "n": "galaxy-eggbert",
+   "u": "https://github.com/openeggbert/galaxy-eggbert",
+   "d": "3D remake of Speedy Blupi / Mobile Eggbert, build on the CNA + CNA Engine.",
+   "s": 3,
+   "t": "engine remake",
+   "ai": true,
+   "c": "2026-08-10"
+  },
+  {
+   "n": "alice-in-botherland",
+   "u": "https://github.com/imthegoodboy/alice-in-botherland",
+   "d": "Alice in Botherland - third-person adventure game in Unreal Engine 5.8.",
+   "s": 3,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-10-23"
+  },
+  {
+   "n": "Gameclip-SNA",
+   "u": "https://github.com/banford74/Gameclip-SNA",
+   "d": "Multimodal Sentiment Analysis for game-related videos, and predicting the overall sentiment & VAR of comments",
+   "s": 2,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-11-22"
+  },
+  {
+   "n": "AcidDrop",
+   "u": "https://github.com/lostjared/AcidDrop",
+   "d": "Remake of classic Atari 2600 game \"Acid Drop\"",
+   "s": 1,
+   "t": "engine remake",
+   "c": "2026-02-06"
   }
  ],
  "sources": {
-  "awesome": 3230,
+  "awesome": 3224,
   "github_search": 933,
   "evergamer": 1998
  },
@@ -160,6 +164,12 @@
    "new": 67,
    "newAll": 112,
    "total": 5935
+  },
+  {
+   "date": "2026-12-06",
+   "new": 43,
+   "newAll": 81,
+   "total": 5929
   }
  ]
 }
