@@ -1,110 +1,113 @@
 {
- "date": "2026-12-07",
- "total": 5936,
- "new": 50,
- "newAll": 81,
- "newAI": 16,
- "newEverGamer": 3,
+ "date": "2026-12-08",
+ "total": 5937,
+ "new": 32,
+ "newAll": 60,
+ "newAI": 25,
+ "newEverGamer": 0,
  "top": [
   {
-   "n": "Vic",
-   "u": "https://evergamer.com/game/eg-vic",
-   "d": "Build an empire from the Stone Age to the space race",
-   "t": "standalone",
-   "eg": "https://evergamer.com/game/eg-vic"
+   "n": "Cyberpunk 2077 (CyPort)",
+   "u": "https://github.com/Thijs2004/CyPort",
+   "d": "Run your own copy of Cyberpunk 2077 for Mac natively on iPhone and iPad (no game files included)",
+   "s": 126,
+   "t": "engine remake",
+   "ai": true,
+   "c": "2026-10-14"
   },
   {
-   "n": "Farshore",
-   "u": "https://evergamer.com/game/eg-farshore",
-   "d": "Capture every city across a sea of islands",
-   "t": "standalone",
-   "eg": "https://evergamer.com/game/eg-farshore"
+   "n": "King's Field (verdite1)",
+   "u": "https://github.com/verdite-project/verdite1",
+   "d": "AI driven attempt at porting King's Field (SLPS-00017) to PC with a variety of improvements",
+   "s": 78,
+   "t": "recompilation",
+   "c": "2026-09-27"
   },
   {
-   "n": "TPA: Trains, Planes, Automobiles",
-   "u": "https://evergamer.com/game/eg-tpa",
-   "d": "Join towns with roads, railways and air routes",
-   "t": "standalone",
-   "eg": "https://evergamer.com/game/eg-tpa"
-  },
-  {
-   "n": "Crusader: No Regret",
-   "u": "https://github.com/sebsebseb1982/crusader-no-regret-decomp",
-   "d": "No pity... No mercy... No Regret.",
-   "s": 37,
+   "n": "silent-hill-rust-remaster",
+   "u": "https://github.com/majbal87/silent-hill-rust-remaster",
+   "d": "Silent Hill (PS1) Rust port: the original game rewritten in Rust as a native Mac app",
+   "s": 24,
    "t": "decompilation",
-   "c": "2026-11-09"
-  },
-  {
-   "n": "Pandora-Station",
-   "u": "https://github.com/willmakes1/Pandora-Station",
-   "d": "A starting point for anyone working with local AI agents. Pandora Station comes with the default HarleyQwen agent but you can drop in models of your choice. The",
-   "s": 3,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-06"
-  },
-  {
-   "n": "cyber-rangers",
-   "u": "https://github.com/bagobor/cyber-rangers",
-   "d": "Turn-based cyberspace sandbox: trade, fight and hack across a hostile network. Browser version is available..",
-   "s": 1,
-   "t": "AI-made game",
-   "ai": true,
    "c": "2026-12-05"
   },
   {
-   "n": "oasis-front-end-game",
-   "u": "https://github.com/RG0104151433/oasis-front-end-game",
+   "n": "top-gear-2-genesis-pc",
+   "u": "https://github.com/vittau/top-gear-2-genesis-pc",
+   "d": "Native PC port of Top Gear 2 (Sega Genesis) via static recompilation: widescreen, true 60 fps, music+SFX together. Bring your own ROM.",
+   "s": 8,
+   "t": "recompilation",
+   "c": "2026-11-05"
+  },
+  {
+   "n": "claude-skills",
+   "u": "https://github.com/AlomoesDataScience/claude-skills",
+   "d": "Claude Code skills for learning and playing games: window control, OCR, background play, OBS recording, stream panel, manuals and wikis, and per-game guides",
    "s": 1,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-10-25"
+   "c": "2026-11-02"
   },
   {
-   "n": "highroller-casino-html",
-   "u": "https://github.com/luxianchuifanvv-cpu/highroller-casino-html",
-   "d": "诺基亚 Java 经典游戏 HTML 复刻作品集：Highroller 赌城、逆转裁判、合金装备、狂野飙车6、极品飞车、帝国时代3 — 单文件 HTML，打开即玩",
+   "n": "jet-set-radio-decomp",
+   "u": "https://github.com/consolesplayingconsoles/jet-set-radio-decomp",
+   "d": "Jet Set Radio (Sega Dreamcast) complete decompilation. No game code: builds from your own disc.  Topics",
    "s": 1,
-   "t": "remake",
-   "c": "2026-12-05"
+   "t": "decompilation",
+   "c": "2026-11-23"
   },
   {
-   "n": "hotd3-re",
-   "u": "https://github.com/M1918IIBAR/hotd3-re",
-   "d": "An attempt to port HoTD3 from 32-bit to 64-bit using Google's Antigravity. Inspired by hotd-ReWrithe and hotd2-re",
-   "s": 1,
-   "t": "remake",
-   "c": "2026-11-19"
-  },
-  {
-   "n": "retro-game-battle",
-   "u": "https://github.com/joergr72idb/retro-game-battle",
-   "d": "Fun project testing AI vibe coding and playing with my old 8-bit computers. It's based on Retro Tron Battle... ",
+   "n": "cooked-books",
+   "u": "https://github.com/pokerface4am/cooked-books",
+   "d": "A roguelike deckbuilder inside a spreadsheet. Cook the books, watch the suspicion meter. Made with Claude Code. 表格做账：在电子表格里做假账的肉鸽卡牌。",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-15"
+   "c": "2026-12-08"
   },
   {
-   "n": "claude-agent-office",
-   "u": "https://github.com/kraiggtr4sh/claude-agent-office",
-   "d": "Indie 2D pixel-art virtual office visualizing Claude Code CLI multi-agents working in real time",
+   "n": "fable-wants-you-to-play-this-game",
+   "u": "https://github.com/ThodaTR/fable-wants-you-to-play-this-game",
+   "d": "First Time (Fable wants you to play this): a small game an AI designed by its own wishes. You leave the screen, do one small real thing, come back and write one",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-05"
+   "c": "2026-12-07"
   },
   {
-   "n": "Browser-based-clicker",
-   "u": "https://github.com/shinelight-333/Browser-based-clicker",
-   "d": "Браузерный кликер о ковке катаны, созданный в парадигме AI-assisted development (Vibe Coding). Чистый JS, 23 автотеста, AI-арт.",
+   "n": "c161-ai-playtesters",
+   "u": "https://github.com/Xinghua-TAO/c161-ai-playtesters",
+   "d": "Stats C161/C261 bonus project: AI agents as playtesters (A/B tests of four web mini-games)",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-13"
+   "c": "2026-12-08"
+  },
+  {
+   "n": "roar-engine",
+   "u": "https://github.com/sukrudurak/roar-engine",
+   "d": "Roar.js — a friendly web game engine for learners and makers. npm install roar-engine",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-07"
+  },
+  {
+   "n": "sandbox_game",
+   "u": "https://github.com/Slawomir125/sandbox_game",
+   "d": "2D physics sandbox game: build engines from gas, fire and moving parts",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-08"
+  },
+  {
+   "n": "chrono-monsoon-spire",
+   "u": "https://github.com/gyana-2008/chrono-monsoon-spire",
+   "d": "This my first game with me ",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-11-29"
   }
  ],
  "sources": {
-  "awesome": 3219,
-  "github_search": 942,
+  "awesome": 3225,
+  "github_search": 936,
   "evergamer": 2001
  },
  "history": [
@@ -167,6 +170,12 @@
    "new": 50,
    "newAll": 81,
    "total": 5936
+  },
+  {
+   "date": "2026-12-08",
+   "new": 32,
+   "newAll": 60,
+   "total": 5937
   }
  ]
 }
