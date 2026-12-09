@@ -1,113 +1,116 @@
 {
- "date": "2026-12-08",
- "total": 5937,
- "new": 32,
- "newAll": 60,
- "newAI": 25,
+ "date": "2026-12-09",
+ "total": 6159,
+ "new": 81,
+ "newAll": 272,
+ "newAI": 33,
  "newEverGamer": 0,
  "top": [
   {
-   "n": "Cyberpunk 2077 (CyPort)",
-   "u": "https://github.com/Thijs2004/CyPort",
-   "d": "Run your own copy of Cyberpunk 2077 for Mac natively on iPhone and iPad (no game files included)",
-   "s": 126,
+   "n": "DOOM (DOOM-ASCII)",
+   "u": "https://github.com/wojciech-graj/doom-ascii",
+   "d": "DooM in the terminal!",
+   "s": 911,
    "t": "engine remake",
    "ai": true,
-   "c": "2026-10-14"
+   "c": "2022-03-08"
   },
   {
-   "n": "King's Field (verdite1)",
-   "u": "https://github.com/verdite-project/verdite1",
-   "d": "AI driven attempt at porting King's Field (SLPS-00017) to PC with a variety of improvements",
-   "s": 78,
-   "t": "recompilation",
-   "c": "2026-09-27"
+   "n": "F.E.A.R. (EchoPatch)",
+   "u": "https://github.com/Wemino/EchoPatch",
+   "d": "Modernizes F.E.A.R. and its expansions with HUD scaling, high-framerate optimizations, controller support, and other quality-of-life enhancements",
+   "s": 804,
+   "t": "engine remake",
+   "c": "2025-02-13"
   },
   {
-   "n": "silent-hill-rust-remaster",
-   "u": "https://github.com/majbal87/silent-hill-rust-remaster",
-   "d": "Silent Hill (PS1) Rust port: the original game rewritten in Rust as a native Mac app",
-   "s": 24,
-   "t": "decompilation",
-   "c": "2026-12-05"
+   "n": "Splinter Cell (EnhancedSC)",
+   "u": "https://github.com/Joshhhuaaa/EnhancedSC",
+   "d": "A major patch for the original Splinter Cell, fixing bugs and adding gameplay improvements.",
+   "s": 637,
+   "t": "engine remake",
+   "c": "2025-04-15"
   },
   {
-   "n": "top-gear-2-genesis-pc",
-   "u": "https://github.com/vittau/top-gear-2-genesis-pc",
-   "d": "Native PC port of Top Gear 2 (Sega Genesis) via static recompilation: widescreen, true 60 fps, music+SFX together. Bring your own ROM.",
-   "s": 8,
-   "t": "recompilation",
-   "c": "2026-11-05"
+   "n": "Dead Space 2 (MarkerPatch)",
+   "u": "https://github.com/Wemino/MarkerPatch",
+   "d": "A patch that fixes various issues and limitations in the PC port of Dead Space 2",
+   "s": 403,
+   "t": "engine remake",
+   "c": "2025-09-20"
   },
   {
-   "n": "claude-skills",
-   "u": "https://github.com/AlomoesDataScience/claude-skills",
-   "d": "Claude Code skills for learning and playing games: window control, OCR, background play, OBS recording, stream panel, manuals and wikis, and per-game guides",
-   "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-11-02"
-  },
-  {
-   "n": "jet-set-radio-decomp",
-   "u": "https://github.com/consolesplayingconsoles/jet-set-radio-decomp",
-   "d": "Jet Set Radio (Sega Dreamcast) complete decompilation. No game code: builds from your own disc.  Topics",
-   "s": 1,
+   "n": "Serial Experiments Lain",
+   "u": "https://github.com/virtualonno/lain",
+   "d": "A matching decompilation of Serial Experiments Lain for PS1",
+   "s": 204,
    "t": "decompilation",
    "c": "2026-11-23"
   },
   {
-   "n": "cooked-books",
-   "u": "https://github.com/pokerface4am/cooked-books",
-   "d": "A roguelike deckbuilder inside a spreadsheet. Cook the books, watch the suspicion meter. Made with Claude Code. 表格做账：在电子表格里做假账的肉鸽卡牌。",
-   "t": "AI-made game",
+   "n": "Capcom vs. SNK 2 (cvs2-naomi-dc)",
+   "u": "https://github.com/gibletto/cvs2-naomi-dc",
+   "d": "100% Byte Matching Decompilation and ports of NAOMI Game Capcom Vs. SNK 2",
+   "s": 73,
+   "t": "decompilation",
    "ai": true,
-   "c": "2026-12-08"
+   "c": "2026-11-24"
   },
   {
-   "n": "fable-wants-you-to-play-this-game",
-   "u": "https://github.com/ThodaTR/fable-wants-you-to-play-this-game",
-   "d": "First Time (Fable wants you to play this): a small game an AI designed by its own wishes. You leave the screen, do one small real thing, come back and write one",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-07"
+   "n": "The House of the Dead 4 (HOTD4 Local Builder)",
+   "u": "https://github.com/davidptrssvea/HOTD4-recomp",
+   "d": "A recomp of The House of The Dead 4 Arcade version with thropies, Chapter selection, Sinden and mouse support, 4k and more.",
+   "s": 72,
+   "t": "recompilation",
+   "c": "2026-11-17"
   },
   {
-   "n": "c161-ai-playtesters",
-   "u": "https://github.com/Xinghua-TAO/c161-ai-playtesters",
-   "d": "Stats C161/C261 bonus project: AI agents as playtesters (A/B tests of four web mini-games)",
-   "t": "AI-made game",
+   "n": "Twisted Metal 2 (OpenTM2)",
+   "u": "https://github.com/Tokatta007/OpenTM2",
+   "d": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
+   "s": 72,
+   "t": "recompilation",
    "ai": true,
-   "c": "2026-12-08"
+   "c": "2026-11-21"
   },
   {
-   "n": "roar-engine",
-   "u": "https://github.com/sukrudurak/roar-engine",
-   "d": "Roar.js — a friendly web game engine for learners and makers. npm install roar-engine",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-07"
+   "n": "Batman: Arkham City (Batman: Arkham City for Android)",
+   "u": "https://github.com/Plastiquewind/BatmanArkhamCityRecomp",
+   "d": "Native Android ARM64 port of Batman: Arkham City GOTY (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
+   "s": 61,
+   "t": "recompilation",
+   "c": "2026-11-30"
   },
   {
-   "n": "sandbox_game",
-   "u": "https://github.com/Slawomir125/sandbox_game",
-   "d": "2D physics sandbox game: build engines from gas, fire and moving parts",
-   "t": "AI-made game",
+   "n": "Gran Turismo 4 (Gran Turismo 4 ReGPU)",
+   "u": "https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU",
+   "d": "Native Windows port of Gran Turismo 4, built on the gt4-decomp decompilation. No game data included.",
+   "s": 49,
+   "t": "engine remake",
    "ai": true,
-   "c": "2026-12-08"
+   "c": "2026-11-26"
   },
   {
-   "n": "chrono-monsoon-spire",
-   "u": "https://github.com/gyana-2008/chrono-monsoon-spire",
-   "d": "This my first game with me ",
-   "t": "AI-made game",
+   "n": "Batman: Arkham Origins (Batman: Arkham Origins for Apple Silicon)",
+   "u": "https://github.com/L0nkC/arkham-origins-mac",
+   "d": "Batman: Arkham Origins natively on Apple Silicon Macs — builds from your own GOG/Steam copy (static recompilation, D3D11/D3D9→Metal)",
+   "s": 48,
+   "t": "recompilation",
    "ai": true,
-   "c": "2026-11-29"
+   "c": "2026-11-30"
+  },
+  {
+   "n": "Vampire: The Masquerade – Bloodlines (vampire-decomp)",
+   "u": "https://github.com/otonomy/vampire-decomp",
+   "d": "Vampire: The Masquerade - Bloodlines decompilation",
+   "s": 38,
+   "t": "decompilation",
+   "c": "2026-11-21"
   }
  ],
  "sources": {
-  "awesome": 3225,
-  "github_search": 936,
+  "awesome": 3489,
+  "github_search": 926,
   "evergamer": 2001
  },
  "history": [
@@ -176,6 +179,12 @@
    "new": 32,
    "newAll": 60,
    "total": 5937
+  },
+  {
+   "date": "2026-12-09",
+   "new": 81,
+   "newAll": 272,
+   "total": 6159
   }
  ]
 }
