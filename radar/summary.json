@@ -1,116 +1,117 @@
 {
- "date": "2026-12-09",
- "total": 6159,
- "new": 81,
- "newAll": 272,
- "newAI": 33,
+ "date": "2026-12-10",
+ "total": 6168,
+ "new": 33,
+ "newAll": 65,
+ "newAI": 24,
  "newEverGamer": 0,
  "top": [
   {
-   "n": "DOOM (DOOM-ASCII)",
-   "u": "https://github.com/wojciech-graj/doom-ascii",
-   "d": "DooM in the terminal!",
-   "s": 911,
+   "n": "OMSI 2 (openOMSI)",
+   "u": "https://github.com/openOMSI-org/openOMSI",
+   "d": "OMSI 2 recreated from scratch in Rust, compatible with every map and mod (requires the original OMSI 2)",
+   "s": 811,
    "t": "engine remake",
    "ai": true,
-   "c": "2022-03-08"
+   "c": "2026-09-27"
   },
   {
-   "n": "F.E.A.R. (EchoPatch)",
-   "u": "https://github.com/Wemino/EchoPatch",
-   "d": "Modernizes F.E.A.R. and its expansions with HUD scaling, high-framerate optimizations, controller support, and other quality-of-life enhancements",
-   "s": 804,
+   "n": "Bloodborne (Bloodborne-Android)",
+   "u": "https://github.com/ducvd89/Bloodborne-Android",
+   "d": "Bloodborne for Android: GSR2/FSR 3.1, Bloodframe frame generation (MAKO-FG or Lossless Scaling LSFG), on-screen controller. Tested on Snapdragon 8 Gen 2 and 8 E",
+   "s": 454,
    "t": "engine remake",
-   "c": "2025-02-13"
-  },
-  {
-   "n": "Splinter Cell (EnhancedSC)",
-   "u": "https://github.com/Joshhhuaaa/EnhancedSC",
-   "d": "A major patch for the original Splinter Cell, fixing bugs and adding gameplay improvements.",
-   "s": 637,
-   "t": "engine remake",
-   "c": "2025-04-15"
-  },
-  {
-   "n": "Dead Space 2 (MarkerPatch)",
-   "u": "https://github.com/Wemino/MarkerPatch",
-   "d": "A patch that fixes various issues and limitations in the PC port of Dead Space 2",
-   "s": 403,
-   "t": "engine remake",
-   "c": "2025-09-20"
-  },
-  {
-   "n": "Serial Experiments Lain",
-   "u": "https://github.com/virtualonno/lain",
-   "d": "A matching decompilation of Serial Experiments Lain for PS1",
-   "s": 204,
-   "t": "decompilation",
-   "c": "2026-11-23"
-  },
-  {
-   "n": "Capcom vs. SNK 2 (cvs2-naomi-dc)",
-   "u": "https://github.com/gibletto/cvs2-naomi-dc",
-   "d": "100% Byte Matching Decompilation and ports of NAOMI Game Capcom Vs. SNK 2",
-   "s": 73,
-   "t": "decompilation",
    "ai": true,
-   "c": "2026-11-24"
+   "c": "2026-10-09"
   },
   {
-   "n": "The House of the Dead 4 (HOTD4 Local Builder)",
-   "u": "https://github.com/davidptrssvea/HOTD4-recomp",
-   "d": "A recomp of The House of The Dead 4 Arcade version with thropies, Chapter selection, Sinden and mouse support, 4k and more.",
-   "s": 72,
+   "n": "Fallout: New Vegas (nv-rs)",
+   "u": "https://github.com/slaterain/nv-rs",
+   "d": "Fallout: New Vegas rebuilt in Rust from the original game's code.",
+   "s": 409,
+   "t": "engine remake",
+   "ai": true,
+   "c": "2026-10-03"
+  },
+  {
+   "n": "Super Mario 64 (Mario 64 MR)",
+   "u": "https://github.com/lucas-martinic/mario64mr",
+   "d": "Mixed reality Super Mario 64 for Meta Quest 3, 3S and 2 (bring your own ROM)",
+   "s": 290,
+   "t": "engine remake",
+   "ai": true,
+   "c": "2026-11-07"
+  },
+  {
+   "n": "Conker's Bad Fur Day",
+   "u": "https://github.com/Raihwy3/Conker3DSRecomp",
+   "d": "A Recompilation of Conker's Bad Fur Day for 3DS",
+   "s": 33,
    "t": "recompilation",
+   "c": "2026-11-13"
+  },
+  {
+   "n": "King's Valley II",
+   "u": "https://github.com/wagenheimer/kings-valley-2",
+   "d": "Open-source King's Valley 2 (King's Valley II) remake for Windows, Linux and macOS. Native MSX1/MSX2 graphics, 60 stages, Edit Contest and a level editor. C# + ",
+   "s": 7,
+   "t": "engine remake",
+   "ai": true,
    "c": "2026-11-17"
   },
   {
-   "n": "Twisted Metal 2 (OpenTM2)",
-   "u": "https://github.com/Tokatta007/OpenTM2",
-   "d": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
-   "s": 72,
-   "t": "recompilation",
+   "n": "truediv",
+   "u": "https://github.com/NatanB4/truediv",
+   "d": "Free, open-source loot and profit tracker for Path of Exile 2. Reads your inventory from the screen and Client.txt, runs on your PC, never reads game memory.",
+   "s": 1,
+   "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-21"
+   "c": "2026-12-03"
   },
   {
-   "n": "Batman: Arkham City (Batman: Arkham City for Android)",
-   "u": "https://github.com/Plastiquewind/BatmanArkhamCityRecomp",
-   "d": "Native Android ARM64 port of Batman: Arkham City GOTY (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
-   "s": 61,
-   "t": "recompilation",
-   "c": "2026-11-30"
-  },
-  {
-   "n": "Gran Turismo 4 (Gran Turismo 4 ReGPU)",
-   "u": "https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU",
-   "d": "Native Windows port of Gran Turismo 4, built on the gt4-decomp decompilation. No game data included.",
-   "s": 49,
-   "t": "engine remake",
-   "ai": true,
-   "c": "2026-11-26"
-  },
-  {
-   "n": "Batman: Arkham Origins (Batman: Arkham Origins for Apple Silicon)",
-   "u": "https://github.com/L0nkC/arkham-origins-mac",
-   "d": "Batman: Arkham Origins natively on Apple Silicon Macs — builds from your own GOG/Steam copy (static recompilation, D3D11/D3D9→Metal)",
-   "s": 48,
-   "t": "recompilation",
+   "n": "token-invaders",
+   "u": "https://github.com/PedNoob/token-invaders",
+   "d": "An arcade game that turns your live Claude Code session into falling words to shoot, so you keep an eye on what the agent is doing. ",
+   "t": "AI-made game",
    "ai": true,
    "c": "2026-11-30"
   },
   {
-   "n": "Vampire: The Masquerade – Bloodlines (vampire-decomp)",
-   "u": "https://github.com/otonomy/vampire-decomp",
-   "d": "Vampire: The Masquerade - Bloodlines decompilation",
-   "s": 38,
-   "t": "decompilation",
-   "c": "2026-11-21"
+   "n": "vitra",
+   "u": "https://github.com/Sandeep-AIPM/vitra",
+   "d": "Vitra - a cozy stained glass puzzle. Drag glass shards into a leaded window and watch it light up. Canvas 2D, built with Claude Code. Work in progress.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-09"
+  },
+  {
+   "n": "2D-Game---EpiMon",
+   "u": "https://github.com/Hustler564/2D-Game---EpiMon",
+   "d": "Jeu vidéo 2D d'exploration et de combat au tour par tour en Java (libGDX, Tiled), réalisé en équipe à Epitech. Ma partie : cartes Tiled, collisions, déplacement",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-10"
+  },
+  {
+   "n": "Facade",
+   "u": "https://github.com/ronniedent023772-glitch/Facade",
+   "d": "Horror game",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-10"
+  },
+  {
+   "n": "north-pole-mission-control-public",
+   "u": "https://github.com/1chrisshannon1-afk/north-pole-mission-control-public",
+   "d": "A live party game where the audience saves Christmas. Built with AI agents for the XI Holiday Vibe Coding Competition.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-10"
   }
  ],
  "sources": {
-  "awesome": 3489,
-  "github_search": 926,
+  "awesome": 3495,
+  "github_search": 923,
   "evergamer": 2001
  },
  "history": [
@@ -185,6 +186,12 @@
    "new": 81,
    "newAll": 272,
    "total": 6159
+  },
+  {
+   "date": "2026-12-10",
+   "new": 33,
+   "newAll": 65,
+   "total": 6168
   }
  ]
 }
