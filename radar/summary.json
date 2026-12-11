@@ -1,117 +1,116 @@
 {
- "date": "2026-12-10",
- "total": 6168,
- "new": 33,
- "newAll": 65,
- "newAI": 24,
+ "date": "2026-12-11",
+ "total": 6163,
+ "new": 30,
+ "newAll": 76,
+ "newAI": 16,
  "newEverGamer": 0,
  "top": [
   {
-   "n": "OMSI 2 (openOMSI)",
-   "u": "https://github.com/openOMSI-org/openOMSI",
-   "d": "OMSI 2 recreated from scratch in Rust, compatible with every map and mod (requires the original OMSI 2)",
-   "s": 811,
+   "n": "Deus Ex (DX RUST)",
+   "u": "https://github.com/Grissyelda/dx-rust",
+   "d": "A ground-up rewrite of the original Deux Ex in Rust for Bevy",
+   "s": 102,
    "t": "engine remake",
    "ai": true,
-   "c": "2026-09-27"
+   "c": "2026-10-28"
   },
   {
-   "n": "Bloodborne (Bloodborne-Android)",
-   "u": "https://github.com/ducvd89/Bloodborne-Android",
-   "d": "Bloodborne for Android: GSR2/FSR 3.1, Bloodframe frame generation (MAKO-FG or Lossless Scaling LSFG), on-screen controller. Tested on Snapdragon 8 Gen 2 and 8 E",
-   "s": 454,
+   "n": "Need for Speed: Underground 2 (Overbright)",
+   "u": "https://github.com/j0braun/overbright",
+   "d": "Reimplementation of Need for Speed: Underground 2 (2004) in Rust and wgpu.",
+   "s": 101,
    "t": "engine remake",
    "ai": true,
-   "c": "2026-10-09"
+   "c": "2026-11-16"
   },
   {
-   "n": "Fallout: New Vegas (nv-rs)",
-   "u": "https://github.com/slaterain/nv-rs",
-   "d": "Fallout: New Vegas rebuilt in Rust from the original game's code.",
-   "s": 409,
+   "n": "Crash Team Racing Nitro-Fueled",
+   "u": "https://github.com/redtreerat/Crash-Team-Racing-Nitro-Fueled-MacOS",
+   "d": "A port of the Crash Team Racing Nitro Fueled for MacOS! Based after the PC port https://github.com/Ryu7w7/OCTR-NitroFueled-PC",
+   "s": 5,
+   "t": "engine remake",
+   "c": "2026-11-22"
+  },
+  {
+   "n": "ETGold",
+   "u": "https://github.com/krazyjakee/etgold",
+   "d": "Modern Wolfenstein: Enemy Territory (Protocol 84) client and dedicated server built in Rust and Bevy",
+   "s": 4,
    "t": "engine remake",
    "ai": true,
-   "c": "2026-10-03"
+   "c": "2026-11-29"
   },
   {
-   "n": "Super Mario 64 (Mario 64 MR)",
-   "u": "https://github.com/lucas-martinic/mario64mr",
-   "d": "Mixed reality Super Mario 64 for Meta Quest 3, 3S and 2 (bring your own ROM)",
-   "s": 290,
+   "n": "OpenCan",
+   "u": "https://github.com/krazyjakee/OpenCan",
+   "d": "A modern rebuild of Worms 2",
+   "s": 2,
    "t": "engine remake",
    "ai": true,
-   "c": "2026-11-07"
+   "c": "2026-10-21"
   },
   {
-   "n": "Conker's Bad Fur Day",
-   "u": "https://github.com/Raihwy3/Conker3DSRecomp",
-   "d": "A Recompilation of Conker's Bad Fur Day for 3DS",
-   "s": 33,
+   "n": "atomiks",
+   "u": "https://github.com/carstene1ns/atomiks",
+   "d": "A remake of the classic Atomix game for modern platforms",
+   "s": 2,
+   "t": "engine remake",
+   "c": "2026-07-14"
+  },
+  {
+   "n": "MM7Recomp",
+   "u": "https://github.com/desmou/MM7Recomp",
+   "d": "Mega Man 7 (SNES) running natively on PC, built from your own ROM, with optional widescreen. Windows and Linux.",
+   "s": 2,
    "t": "recompilation",
-   "c": "2026-11-13"
+   "c": "2026-12-10"
   },
   {
-   "n": "King's Valley II",
-   "u": "https://github.com/wagenheimer/kings-valley-2",
-   "d": "Open-source King's Valley 2 (King's Valley II) remake for Windows, Linux and macOS. Native MSX1/MSX2 graphics, 60 stages, Edit Contest and a level editor. C# + ",
-   "s": 7,
-   "t": "engine remake",
-   "ai": true,
-   "c": "2026-11-17"
-  },
-  {
-   "n": "truediv",
-   "u": "https://github.com/NatanB4/truediv",
-   "d": "Free, open-source loot and profit tracker for Path of Exile 2. Reads your inventory from the screen and Client.txt, runs on your PC, never reads game memory.",
+   "n": "roulette-game",
+   "u": "https://github.com/asoaresbb/roulette-game",
+   "d": "Two-player push-your-luck game on a fairground wheel, in plain JavaScript, HTML and CSS. First to 50 wins; land on 0 or 9 and you lose the round.",
    "s": 1,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-03"
+   "c": "2026-12-11"
   },
   {
-   "n": "token-invaders",
-   "u": "https://github.com/PedNoob/token-invaders",
-   "d": "An arcade game that turns your live Claude Code session into falling words to shoot, so you keep an eye on what the agent is doing. ",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-11-30"
+   "n": "sims-bustin-out-recomp",
+   "u": "https://github.com/ArtemSupa/sims-bustin-out-recomp",
+   "d": "Recompilacion estatica de The Sims: Bustin' Out (Game Boy Advance) a un ejecutable nativo: el codigo ARM del juego se traduce a C y un runtime propio reimplemen",
+   "s": 1,
+   "t": "recompilation",
+   "c": "2026-12-11"
   },
   {
-   "n": "vitra",
-   "u": "https://github.com/Sandeep-AIPM/vitra",
-   "d": "Vitra - a cozy stained glass puzzle. Drag glass shards into a leaded window and watch it light up. Canvas 2D, built with Claude Code. Work in progress.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-09"
+   "n": "bigolbass2-recomp",
+   "u": "https://github.com/fazrigading/bigolbass2-recomp",
+   "d": "Big Ol' Bass 2 PS1 (SLUS-01259) Recompilation Project for Windows and Linux",
+   "s": 1,
+   "t": "recompilation",
+   "c": "2026-12-11"
   },
   {
-   "n": "2D-Game---EpiMon",
-   "u": "https://github.com/Hustler564/2D-Game---EpiMon",
-   "d": "Jeu vidéo 2D d'exploration et de combat au tour par tour en Java (libGDX, Tiled), réalisé en équipe à Epitech. Ma partie : cartes Tiled, collisions, déplacement",
+   "n": "Highway-weaver",
+   "u": "https://github.com/RUCKSER32/Highway-weaver",
+   "d": "A vibe coded highway bike racing game",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-10"
+   "c": "2026-12-11"
   },
   {
-   "n": "Facade",
-   "u": "https://github.com/ronniedent023772-glitch/Facade",
-   "d": "Horror game",
+   "n": "astra-dev-lab",
+   "u": "https://github.com/snufy89/astra-dev-lab",
+   "d": "ASTRA DEV TEAM lab: playable browser games and AI-assisted coding experiments.",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-10"
-  },
-  {
-   "n": "north-pole-mission-control-public",
-   "u": "https://github.com/1chrisshannon1-afk/north-pole-mission-control-public",
-   "d": "A live party game where the audience saves Christmas. Built with AI agents for the XI Holiday Vibe Coding Competition.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-10"
+   "c": "2026-12-11"
   }
  ],
  "sources": {
-  "awesome": 3495,
-  "github_search": 923,
+  "awesome": 3490,
+  "github_search": 912,
   "evergamer": 2001
  },
  "history": [
@@ -192,6 +191,12 @@
    "new": 33,
    "newAll": 65,
    "total": 6168
+  },
+  {
+   "date": "2026-12-11",
+   "new": 30,
+   "newAll": 76,
+   "total": 6163
   }
  ]
 }
