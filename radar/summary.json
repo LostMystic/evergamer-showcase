@@ -1,116 +1,115 @@
 {
- "date": "2026-12-11",
- "total": 6163,
- "new": 30,
- "newAll": 76,
- "newAI": 16,
+ "date": "2026-12-12",
+ "total": 6103,
+ "new": 26,
+ "newAll": 73,
+ "newAI": 15,
  "newEverGamer": 0,
  "top": [
   {
-   "n": "Deus Ex (DX RUST)",
-   "u": "https://github.com/Grissyelda/dx-rust",
-   "d": "A ground-up rewrite of the original Deux Ex in Rust for Bevy",
-   "s": 102,
-   "t": "engine remake",
-   "ai": true,
-   "c": "2026-10-28"
+   "n": "Digimon World 3 (D-W-3-Recomp)",
+   "u": "https://github.com/xcore-dev/D-W-3-Recomp",
+   "s": 21,
+   "t": "recompilation",
+   "c": "2026-08-12"
   },
   {
-   "n": "Need for Speed: Underground 2 (Overbright)",
-   "u": "https://github.com/j0braun/overbright",
-   "d": "Reimplementation of Need for Speed: Underground 2 (2004) in Rust and wgpu.",
-   "s": 101,
-   "t": "engine remake",
+   "n": "totm-psp",
+   "u": "https://github.com/entitybtw/totm-psp",
+   "d": "Fan port of Tomb of the Mask and Tomb of the Mask: Color to the Sony PSP (engine + builder, bring your own game files)",
+   "s": 5,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-12"
+  },
+  {
+   "n": "Dave Mirra Freestyle BMX",
+   "u": "https://github.com/ADHD-TISM/Dave-Mirra-Recomp",
+   "d": "Static recompilation of Dave Mirra Freestyle BMX (PS1) for Windows. Bring your own disc image.",
+   "s": 3,
+   "t": "recompilation",
+   "ai": true,
+   "c": "2026-11-13"
+  },
+  {
+   "n": "modjolt",
+   "u": "https://github.com/modjolt/modjolt",
+   "d": "Vibe modding: game modding for the open-source apps you use every day, powered by AI. Create features, install and combine mods, share them, and keep them worki",
+   "s": 3,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-11"
+  },
+  {
+   "n": "eclipse-tokyo",
+   "u": "https://github.com/shim0114/eclipse-tokyo",
+   "d": "A 3D sword-action game made by vibe-coding",
+   "s": 2,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-07"
+  },
+  {
+   "n": "HippoHop-Recomp",
+   "u": "https://github.com/Syncr0ndi/HippoHop-Recomp",
+   "d": "Timon & Pumbaa's Hippo Hop (Disney, 1996) statically recompiled to run natively on Windows 10/11. Bring your own CD image - no game data included.",
+   "s": 2,
+   "t": "recompilation",
+   "c": "2026-12-03"
+  },
+  {
+   "n": "D6Deck",
+   "u": "https://github.com/doom37724-lab/D6Deck",
+   "d": "Free, open-source offline app for the Fifine AmpliGame D6 stream deck: animated keys, live Spotify info, 3 pages, games and a GIF screen saver. Made with Claude",
+   "s": 1,
+   "t": "AI-made game",
    "ai": true,
    "c": "2026-11-16"
   },
   {
-   "n": "Crash Team Racing Nitro-Fueled",
-   "u": "https://github.com/redtreerat/Crash-Team-Racing-Nitro-Fueled-MacOS",
-   "d": "A port of the Crash Team Racing Nitro Fueled for MacOS! Based after the PC port https://github.com/Ryu7w7/OCTR-NitroFueled-PC",
-   "s": 5,
-   "t": "engine remake",
-   "c": "2026-11-22"
-  },
-  {
-   "n": "ETGold",
-   "u": "https://github.com/krazyjakee/etgold",
-   "d": "Modern Wolfenstein: Enemy Territory (Protocol 84) client and dedicated server built in Rust and Bevy",
-   "s": 4,
-   "t": "engine remake",
-   "ai": true,
-   "c": "2026-11-29"
-  },
-  {
-   "n": "OpenCan",
-   "u": "https://github.com/krazyjakee/OpenCan",
-   "d": "A modern rebuild of Worms 2",
-   "s": 2,
-   "t": "engine remake",
-   "ai": true,
-   "c": "2026-10-21"
-  },
-  {
-   "n": "atomiks",
-   "u": "https://github.com/carstene1ns/atomiks",
-   "d": "A remake of the classic Atomix game for modern platforms",
-   "s": 2,
-   "t": "engine remake",
-   "c": "2026-07-14"
-  },
-  {
-   "n": "MM7Recomp",
-   "u": "https://github.com/desmou/MM7Recomp",
-   "d": "Mega Man 7 (SNES) running natively on PC, built from your own ROM, with optional widescreen. Windows and Linux.",
-   "s": 2,
-   "t": "recompilation",
-   "c": "2026-12-10"
-  },
-  {
-   "n": "roulette-game",
-   "u": "https://github.com/asoaresbb/roulette-game",
-   "d": "Two-player push-your-luck game on a fairground wheel, in plain JavaScript, HTML and CSS. First to 50 wins; land on 0 or 9 and you lose the round.",
+   "n": "TurricanRecomp",
+   "u": "https://github.com/vcorp/TurricanRecomp",
+   "d": "Turrican I per Amiga 500 ricompilato per PC - Static recompilation of Turrican (Amiga 500) to native Windows PC",
    "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-11"
+   "t": "recompilation",
+   "c": "2026-12-05"
   },
   {
-   "n": "sims-bustin-out-recomp",
-   "u": "https://github.com/ArtemSupa/sims-bustin-out-recomp",
-   "d": "Recompilacion estatica de The Sims: Bustin' Out (Game Boy Advance) a un ejecutable nativo: el codigo ARM del juego se traduce a C y un runtime propio reimplemen",
+   "n": "SuperStarWarsTrilogy-PC-recomp",
+   "u": "https://github.com/scandro1d/SuperStarWarsTrilogy-PC-recomp",
+   "d": "Unofficial PC port of Super Star Wars, The Empire Strikes Back and Return of the Jedi (SNES) by static recompilation: true widescreen, 4K, CRT shaders, run and ",
    "s": 1,
    "t": "recompilation",
    "c": "2026-12-11"
   },
   {
-   "n": "bigolbass2-recomp",
-   "u": "https://github.com/fazrigading/bigolbass2-recomp",
-   "d": "Big Ol' Bass 2 PS1 (SLUS-01259) Recompilation Project for Windows and Linux",
-   "s": 1,
-   "t": "recompilation",
-   "c": "2026-12-11"
+   "n": "voidshot",
+   "u": "https://github.com/arfanahmadkhan07-jpg/voidshot",
+   "d": "VOIDSHOT is a fast-paced, arcade space shooter where every run pushes your reflexes and build strategy to the limit. Pilot your starfighter through endless wave",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-12"
   },
   {
-   "n": "Highway-weaver",
-   "u": "https://github.com/RUCKSER32/Highway-weaver",
-   "d": "A vibe coded highway bike racing game",
+   "n": "Clipz",
+   "u": "https://github.com/cwnts/Clipz",
+   "d": "Game Clipping for linux with auto clipping(auto clipping works for cs2 says dota2 idk claude did that needs cfg file though) )",
    "t": "AI-made game",
    "ai": true,
    "c": "2026-12-11"
   },
   {
-   "n": "astra-dev-lab",
-   "u": "https://github.com/snufy89/astra-dev-lab",
-   "d": "ASTRA DEV TEAM lab: playable browser games and AI-assisted coding experiments.",
+   "n": "gashin-game",
+   "u": "https://github.com/Gashin0601/gashin-game",
+   "d": "iPhone のブラウザで遊べるミニゲーム集。AI にプロンプトを1つ渡すと、こういうゲームが作れます。",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-11"
+   "c": "2026-12-12"
   }
  ],
  "sources": {
-  "awesome": 3490,
-  "github_search": 912,
+  "awesome": 3475,
+  "github_search": 858,
   "evergamer": 2001
  },
  "history": [
@@ -197,6 +196,12 @@
    "new": 30,
    "newAll": 76,
    "total": 6163
+  },
+  {
+   "date": "2026-12-12",
+   "new": 26,
+   "newAll": 73,
+   "total": 6103
   }
  ]
 }
