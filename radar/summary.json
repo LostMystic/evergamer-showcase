@@ -1,115 +1,112 @@
 {
- "date": "2026-12-12",
- "total": 6103,
- "new": 26,
- "newAll": 73,
- "newAI": 15,
+ "date": "2026-12-13",
+ "total": 6124,
+ "new": 42,
+ "newAll": 91,
+ "newAI": 28,
  "newEverGamer": 0,
  "top": [
   {
-   "n": "Digimon World 3 (D-W-3-Recomp)",
-   "u": "https://github.com/xcore-dev/D-W-3-Recomp",
-   "s": 21,
-   "t": "recompilation",
-   "c": "2026-08-12"
+   "n": "browser-games",
+   "u": "https://github.com/ajayramxai/browser-games",
+   "d": "Two browser games built with Claude Code: Stop the Scroll (a 60-second video editing rhythm game) and Inkland (territory-capture arcade). Play in your browser.",
+   "s": 1,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-13"
   },
   {
-   "n": "totm-psp",
-   "u": "https://github.com/entitybtw/totm-psp",
-   "d": "Fan port of Tomb of the Mask and Tomb of the Mask: Color to the Sony PSP (engine + builder, bring your own game files)",
-   "s": 5,
+   "n": "ThousandArmsAndroid",
+   "u": "https://github.com/Santolege/ThousandArmsAndroid",
+   "d": "Native Android (arm64-v8a) static recompilation port of Thousand Arms (PS1, 1998) with OpenGL ES 3.0 PGXP, Touch & Gamepad controls, Dual Audio (EN/JP), 116 Tro",
+   "s": 1,
+   "t": "recompilation",
+   "c": "2026-12-13"
+  },
+  {
+   "n": "AmongAI",
+   "u": "https://github.com/FrostWink/AmongAI",
+   "d": "Among AI is an unofficial fan-made project inspired by the social deduction game Among Us.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-13"
+  },
+  {
+   "n": "statup",
+   "u": "https://github.com/RanaTalha04/statup",
+   "d": "An RPG fitness tracker: level up by training. Clear Daily Quests, raid Instant Dungeons, extract Shadows — or face the Penalty Zone.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-13"
+  },
+  {
+   "n": "pc-man-win",
+   "u": "https://github.com/by321/pc-man-win",
+   "d": "C++ 64-bit Windows port of 1982 DOS CGA game PC-Man",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-13"
+  },
+  {
+   "n": "clde_hme",
+   "u": "https://github.com/triebma24-alt/clde_hme",
+   "d": "Ein Arcade-Snake mit Biss – 5 kombinierbare Modi, 8 Items, Web/Windows/Linux/Android. Godot 4.8, entwickelt mit Claude Code.",
    "t": "AI-made game",
    "ai": true,
    "c": "2026-12-12"
   },
   {
-   "n": "Dave Mirra Freestyle BMX",
-   "u": "https://github.com/ADHD-TISM/Dave-Mirra-Recomp",
-   "d": "Static recompilation of Dave Mirra Freestyle BMX (PS1) for Windows. Bring your own disc image.",
-   "s": 3,
-   "t": "recompilation",
-   "ai": true,
-   "c": "2026-11-13"
-  },
-  {
-   "n": "modjolt",
-   "u": "https://github.com/modjolt/modjolt",
-   "d": "Vibe modding: game modding for the open-source apps you use every day, powered by AI. Create features, install and combine mods, share them, and keep them worki",
-   "s": 3,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-11"
-  },
-  {
-   "n": "eclipse-tokyo",
-   "u": "https://github.com/shim0114/eclipse-tokyo",
-   "d": "A 3D sword-action game made by vibe-coding",
-   "s": 2,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-07"
-  },
-  {
-   "n": "HippoHop-Recomp",
-   "u": "https://github.com/Syncr0ndi/HippoHop-Recomp",
-   "d": "Timon & Pumbaa's Hippo Hop (Disney, 1996) statically recompiled to run natively on Windows 10/11. Bring your own CD image - no game data included.",
-   "s": 2,
-   "t": "recompilation",
-   "c": "2026-12-03"
-  },
-  {
-   "n": "D6Deck",
-   "u": "https://github.com/doom37724-lab/D6Deck",
-   "d": "Free, open-source offline app for the Fifine AmpliGame D6 stream deck: animated keys, live Spotify info, 3 pages, games and a GIF screen saver. Made with Claude",
-   "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-11-16"
-  },
-  {
-   "n": "TurricanRecomp",
-   "u": "https://github.com/vcorp/TurricanRecomp",
-   "d": "Turrican I per Amiga 500 ricompilato per PC - Static recompilation of Turrican (Amiga 500) to native Windows PC",
-   "s": 1,
-   "t": "recompilation",
-   "c": "2026-12-05"
-  },
-  {
-   "n": "SuperStarWarsTrilogy-PC-recomp",
-   "u": "https://github.com/scandro1d/SuperStarWarsTrilogy-PC-recomp",
-   "d": "Unofficial PC port of Super Star Wars, The Empire Strikes Back and Return of the Jedi (SNES) by static recompilation: true widescreen, 4K, CRT shaders, run and ",
-   "s": 1,
-   "t": "recompilation",
-   "c": "2026-12-11"
-  },
-  {
-   "n": "voidshot",
-   "u": "https://github.com/arfanahmadkhan07-jpg/voidshot",
-   "d": "VOIDSHOT is a fast-paced, arcade space shooter where every run pushes your reflexes and build strategy to the limit. Pilot your starfighter through endless wave",
+   "n": "Jacobs-Zombie-Outbreak",
+   "u": "https://github.com/marknakasone85/Jacobs-Zombie-Outbreak",
+   "d": "Part 3 of Jacob's Zombie Survival: a first-person zombie shooter. Free to play in the browser on computers, tablets and phones.",
    "t": "AI-made game",
    "ai": true,
    "c": "2026-12-12"
   },
   {
-   "n": "Clipz",
-   "u": "https://github.com/cwnts/Clipz",
-   "d": "Game Clipping for linux with auto clipping(auto clipping works for cs2 says dota2 idk claude did that needs cfg file though) )",
+   "n": "who-robbed-lafayette",
+   "u": "https://github.com/roberjo/who-robbed-lafayette",
+   "d": "A sarcastic 16-bit style browser RPG set in LaGrange, Georgia. Somebody robbed the Lafayette statue.",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-11"
+   "c": "2026-12-13"
   },
   {
-   "n": "gashin-game",
-   "u": "https://github.com/Gashin0601/gashin-game",
-   "d": "iPhone のブラウザで遊べるミニゲーム集。AI にプロンプトを1つ渡すと、こういうゲームが作れます。",
+   "n": "airxonix-hd",
+   "u": "https://github.com/dor2500/airxonix-hd",
+   "d": "AirXonix (2003) remastered: D3D11 renderer up to 4K, widescreen, Hebrew, new characters, enemies and power-ups. Needs your own copy of the game.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-12"
+  },
+  {
+   "n": "Real_Fix_or_Fake_Fix",
+   "u": "https://github.com/druhardua/Real_Fix_or_Fake_Fix",
+   "d": "Real Fix or Fake Fix? is a 10-minute help-desk party game where coworkers race to tell the real tech-support fixes from the ridiculous fake ones, while the host",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-11-20"
+  },
+  {
+   "n": "Kinoautomat",
+   "u": "https://github.com/cpmmckeown/Kinoautomat",
+   "d": "A drag and drop engine for creating FMV games, interactive films and iDocs. ",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-11-28"
+  },
+  {
+   "n": "tuxotorpedo",
+   "u": "https://github.com/sipiatti/tuxotorpedo",
+   "d": "Advanced torpedo game with Tux the Penguin",
    "t": "AI-made game",
    "ai": true,
    "c": "2026-12-12"
   }
  ],
  "sources": {
-  "awesome": 3475,
-  "github_search": 858,
+  "awesome": 3471,
+  "github_search": 874,
   "evergamer": 2001
  },
  "history": [
@@ -202,6 +199,12 @@
    "new": 26,
    "newAll": 73,
    "total": 6103
+  },
+  {
+   "date": "2026-12-13",
+   "new": 42,
+   "newAll": 91,
+   "total": 6124
   }
  ]
 }
