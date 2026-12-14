@@ -1,113 +1,113 @@
 {
- "date": "2026-12-13",
- "total": 6124,
- "new": 42,
- "newAll": 91,
- "newAI": 28,
- "newEverGamer": 0,
+ "date": "2026-12-14",
+ "total": 6129,
+ "new": 27,
+ "newAll": 62,
+ "newAI": 18,
+ "newEverGamer": 1,
  "top": [
   {
-   "n": "browser-games",
-   "u": "https://github.com/ajayramxai/browser-games",
-   "d": "Two browser games built with Claude Code: Stop the Scroll (a 60-second video editing rhythm game) and Inkland (territory-capture arcade). Play in your browser.",
-   "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-13"
+   "n": "Alien-Trilogy-Enhanced-Version",
+   "u": "https://github.com/Atlantean98/Alien-Trilogy-Enhanced-Version",
+   "d": "Alien Trilogy: Enhanced Version - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
+   "s": 67,
+   "t": "decompilation",
+   "c": "2026-11-21"
   },
   {
-   "n": "ThousandArmsAndroid",
-   "u": "https://github.com/Santolege/ThousandArmsAndroid",
-   "d": "Native Android (arm64-v8a) static recompilation port of Thousand Arms (PS1, 1998) with OpenGL ES 3.0 PGXP, Touch & Gamepad controls, Dual Audio (EN/JP), 116 Tro",
-   "s": 1,
+   "n": "Paint Swirl Unlimited",
+   "u": "https://evergamer.com/game/paint-swirl-unlimited-gqqk",
+   "d": "Pour real pigment drops, swirl once, and chase an exact match across endless random color targets.",
+   "t": "posted on EverGamer",
+   "eg": "https://evergamer.com/game/paint-swirl-unlimited-gqqk",
+   "c": "2026-12-14"
+  },
+  {
+   "n": "Beyond Dark Castle",
+   "u": "https://github.com/r41n60w/bdc_disasm",
+   "d": "Beyond Dark Castle (1987, Mac) game disassembly, in Motorola 68000 assembly language.",
+   "s": 15,
+   "t": "disassembly",
+   "c": "2020-09-09"
+  },
+  {
+   "n": "TreasurePlanetRecomp",
+   "u": "https://github.com/kingTaven/TreasurePlanetRecomp",
+   "d": "Native PC port of Disney's Treasure Planet (PS1) by static recompilation. Bring your own disc.",
+   "s": 8,
    "t": "recompilation",
-   "c": "2026-12-13"
+   "c": "2026-12-05"
   },
   {
-   "n": "AmongAI",
-   "u": "https://github.com/FrostWink/AmongAI",
-   "d": "Among AI is an unofficial fan-made project inspired by the social deduction game Among Us.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-13"
+   "n": "Army Men: Sarge's Heroes",
+   "u": "https://github.com/theurbanninja1993-sketch/army-men-sarges-heroes-recomp",
+   "d": "Unofficial Dreamcast Army Men: Sarge's Heroes native Linux port. Modern controls, mouse camera, and widescreen. Windows version coming soon.",
+   "s": 6,
+   "t": "recompilation",
+   "c": "2026-10-27"
   },
   {
-   "n": "statup",
-   "u": "https://github.com/RanaTalha04/statup",
-   "d": "An RPG fitness tracker: level up by training. Clear Daily Quests, raid Instant Dungeons, extract Shadows — or face the Penalty Zone.",
+   "n": "highway-roads",
+   "u": "https://github.com/vinamrapatelel26-lab/highway-roads",
+   "d": "A vibe-coded WebGL driving game inspired by Slow Roads. Explore four Indian routes and New York City with seven cars, cockpit views, changing weather and three ",
+   "s": 1,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-13"
+   "c": "2026-12-14"
   },
   {
-   "n": "pc-man-win",
-   "u": "https://github.com/by321/pc-man-win",
-   "d": "C++ 64-bit Windows port of 1982 DOS CGA game PC-Man",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-13"
+   "n": "RobotOdyssey",
+   "u": "https://github.com/mdaskalov/RobotOdyssey",
+   "d": "A macOS recreation of Robot Odyssey, the 1984 Apple II game by The Learning Company",
+   "s": 1,
+   "t": "source port",
+   "c": "2026-11-01"
   },
   {
-   "n": "clde_hme",
-   "u": "https://github.com/triebma24-alt/clde_hme",
-   "d": "Ein Arcade-Snake mit Biss – 5 kombinierbare Modi, 8 Items, Web/Windows/Linux/Android. Godot 4.8, entwickelt mit Claude Code.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-12"
+   "n": "awesome-ai-worlds",
+   "u": "https://github.com/Paulhb7/awesome-ai-worlds",
+   "d": "Playable browser worlds people build with their AI (GPT-6.3 Astra, Claude Opus and Fable), gathered on the Oasis",
+   "s": 1,
+   "t": "remake",
+   "c": "2026-12-14"
   },
   {
-   "n": "Jacobs-Zombie-Outbreak",
-   "u": "https://github.com/marknakasone85/Jacobs-Zombie-Outbreak",
-   "d": "Part 3 of Jacob's Zombie Survival: a first-person zombie shooter. Free to play in the browser on computers, tablets and phones.",
+   "n": "snake-3d",
+   "u": "https://github.com/ridwantamami/snake-3d",
+   "d": "🐍 Game Snake 3D di browser – JavaScript + Three.js, kontrol keyboard & layar sentuh.",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-12"
+   "c": "2026-12-14"
   },
   {
-   "n": "who-robbed-lafayette",
-   "u": "https://github.com/roberjo/who-robbed-lafayette",
-   "d": "A sarcastic 16-bit style browser RPG set in LaGrange, Georgia. Somebody robbed the Lafayette statue.",
+   "n": "tupi-game",
+   "u": "https://github.com/ridwantamami/tupi-game",
+   "d": "🐿️ Game petualangan 3D di browser (PC & HP) – 5 dunia + boss. JavaScript + Three.js, hasil vibe coding.",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-13"
+   "c": "2026-12-14"
   },
   {
-   "n": "airxonix-hd",
-   "u": "https://github.com/dor2500/airxonix-hd",
-   "d": "AirXonix (2003) remastered: D3D11 renderer up to 4K, widescreen, Hebrew, new characters, enemies and power-ups. Needs your own copy of the game.",
+   "n": "swarm-it-play",
+   "u": "https://github.com/itailiors/swarm-it-play",
+   "d": "Swarm It: free browser game (beta). Unofficial parody.",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-12"
+   "c": "2026-12-14"
   },
   {
-   "n": "Real_Fix_or_Fake_Fix",
-   "u": "https://github.com/druhardua/Real_Fix_or_Fake_Fix",
-   "d": "Real Fix or Fake Fix? is a 10-minute help-desk party game where coworkers race to tell the real tech-support fixes from the ridiculous fake ones, while the host",
+   "n": "terraria-vanilla-qol-mod",
+   "u": "https://github.com/xmgzxmgz/terraria-vanilla-qol-mod",
+   "d": "Runtime QoL patch set & creation wand for vanilla Terraria 1.4.6.2 — no tModLoader, no game files replaced. Harmony injection, Chinese UI, multiplayer support.",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-20"
-  },
-  {
-   "n": "Kinoautomat",
-   "u": "https://github.com/cpmmckeown/Kinoautomat",
-   "d": "A drag and drop engine for creating FMV games, interactive films and iDocs. ",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-11-28"
-  },
-  {
-   "n": "tuxotorpedo",
-   "u": "https://github.com/sipiatti/tuxotorpedo",
-   "d": "Advanced torpedo game with Tux the Penguin",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-12"
+   "c": "2026-12-14"
   }
  ],
  "sources": {
-  "awesome": 3471,
-  "github_search": 874,
-  "evergamer": 2001
+  "awesome": 3469,
+  "github_search": 881,
+  "evergamer": 2002
  },
  "history": [
   {
@@ -205,6 +205,12 @@
    "new": 42,
    "newAll": 91,
    "total": 6124
+  },
+  {
+   "date": "2026-12-14",
+   "new": 27,
+   "newAll": 62,
+   "total": 6129
   }
  ]
 }
