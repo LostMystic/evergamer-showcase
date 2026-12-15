@@ -1,113 +1,114 @@
 {
- "date": "2026-12-14",
- "total": 6129,
- "new": 27,
- "newAll": 62,
- "newAI": 18,
+ "date": "2026-12-15",
+ "total": 6143,
+ "new": 49,
+ "newAll": 71,
+ "newAI": 35,
  "newEverGamer": 1,
  "top": [
   {
-   "n": "Alien-Trilogy-Enhanced-Version",
-   "u": "https://github.com/Atlantean98/Alien-Trilogy-Enhanced-Version",
-   "d": "Alien Trilogy: Enhanced Version - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
-   "s": 67,
-   "t": "decompilation",
-   "c": "2026-11-21"
+   "n": "ME3Tweaks Mod Manager",
+   "u": "https://github.com/ME3Tweaks/ME3TweaksModManager",
+   "d": "Mod Manager for Mass Effect Original Trilogy and Mass Effect Legendary Edition",
+   "s": 195,
+   "t": "engine remake",
+   "c": "2019-09-04"
   },
   {
-   "n": "Paint Swirl Unlimited",
-   "u": "https://evergamer.com/game/paint-swirl-unlimited-gqqk",
-   "d": "Pour real pigment drops, swirl once, and chase an exact match across endless random color targets.",
-   "t": "posted on EverGamer",
-   "eg": "https://evergamer.com/game/paint-swirl-unlimited-gqqk",
-   "c": "2026-12-14"
-  },
-  {
-   "n": "Beyond Dark Castle",
-   "u": "https://github.com/r41n60w/bdc_disasm",
-   "d": "Beyond Dark Castle (1987, Mac) game disassembly, in Motorola 68000 assembly language.",
-   "s": 15,
-   "t": "disassembly",
-   "c": "2020-09-09"
-  },
-  {
-   "n": "TreasurePlanetRecomp",
-   "u": "https://github.com/kingTaven/TreasurePlanetRecomp",
-   "d": "Native PC port of Disney's Treasure Planet (PS1) by static recompilation. Bring your own disc.",
-   "s": 8,
+   "n": "The Sims 2 Legacy Collection (pc_decomp_ts2)",
+   "u": "https://github.com/phys-winner/pc_decomp_ts2",
+   "d": "The Sims 2 Legacy Collection for ARM64 Android through static recompilation.",
+   "s": 100,
    "t": "recompilation",
-   "c": "2026-12-05"
+   "ai": true,
+   "c": "2026-11-17"
   },
   {
-   "n": "Army Men: Sarge's Heroes",
-   "u": "https://github.com/theurbanninja1993-sketch/army-men-sarges-heroes-recomp",
-   "d": "Unofficial Dreamcast Army Men: Sarge's Heroes native Linux port. Modern controls, mouse camera, and widescreen. Windows version coming soon.",
+   "n": "King's Field (Verdite2 – King's Field PC port)",
+   "u": "https://github.com/verdite-project/verdite2",
+   "d": "AI assisted port of King's Field (SLUS-00158)",
+   "s": 100,
+   "t": "source port",
+   "c": "2026-08-16"
+  },
+  {
+   "n": "King's Field II (verdite3)",
+   "u": "https://github.com/verdite-project/verdite3",
+   "d": "AI driven attempt at porting King's Field II (SLUS-00255) to PC with a variety of improvements",
+   "s": 64,
+   "t": "source port",
+   "c": "2026-09-27"
+  },
+  {
+   "n": "Wonderhop Infinite",
+   "u": "https://evergamer.com/game/wonderhop-infinite-tufq",
+   "d": "Rapid-fire four-way trivia in the browser—daily challenge plus endless rounds.",
+   "t": "posted on EverGamer",
+   "eg": "https://evergamer.com/game/wonderhop-infinite-tufq",
+   "c": "2026-12-15"
+  },
+  {
+   "n": "PicaPauRecomp",
+   "u": "https://github.com/wellingtonraam/PicaPauRecomp",
+   "d": "Native static recompilation of Férias Frustradas do Pica-Pau (Sega Mega Drive;/Genesis, Brazil) for PC, with widescreen and enhanced graphics. Requires the orig",
    "s": 6,
    "t": "recompilation",
-   "c": "2026-10-27"
+   "c": "2026-12-09"
   },
   {
-   "n": "highway-roads",
-   "u": "https://github.com/vinamrapatelel26-lab/highway-roads",
-   "d": "A vibe-coded WebGL driving game inspired by Slow Roads. Explore four Indian routes and New York City with seven cars, cockpit views, changing weather and three ",
-   "s": 1,
+   "n": "18 Wheeler: American Pro Trucker",
+   "u": "https://github.com/Qilin1066/18Wheeler--QilinRecomp",
+   "d": "18Wheeler--QilinRecomp is a Dreamcast static recompilation port of 18 Wheeler: American Pro Trucker with Vulkan rendering and SDL3 support.",
+   "s": 3,
+   "t": "recompilation",
+   "c": "2026-12-08"
+  },
+  {
+   "n": "muse-charm-resources",
+   "u": "https://github.com/alexbrie/muse-charm-resources",
+   "d": "Muse Charm resources for humans and AI agents: app development, apps, games, and other links.",
+   "s": 2,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-14"
+   "c": "2026-12-10"
   },
   {
-   "n": "RobotOdyssey",
-   "u": "https://github.com/mdaskalov/RobotOdyssey",
-   "d": "A macOS recreation of Robot Odyssey, the 1984 Apple II game by The Learning Company",
-   "s": 1,
-   "t": "source port",
-   "c": "2026-11-01"
+   "n": "Alien Shooter 2: Reloaded",
+   "u": "https://github.com/badcats72/alienshooter2-portmaster",
+   "d": "Alien Shooter 2: Reloaded (GOG) statically recompiled to ARM64 for handhelds (PortMaster). Bring your own game files.",
+   "t": "recompilation",
+   "ai": true,
+   "c": "2026-11-27"
   },
   {
-   "n": "awesome-ai-worlds",
-   "u": "https://github.com/Paulhb7/awesome-ai-worlds",
-   "d": "Playable browser worlds people build with their AI (GPT-6.3 Astra, Claude Opus and Fable), gathered on the Oasis",
-   "s": 1,
-   "t": "remake",
-   "c": "2026-12-14"
-  },
-  {
-   "n": "snake-3d",
-   "u": "https://github.com/ridwantamami/snake-3d",
-   "d": "🐍 Game Snake 3D di browser – JavaScript + Three.js, kontrol keyboard & layar sentuh.",
+   "n": "factorial-browser-games",
+   "u": "https://github.com/ArchTheEngineer/factorial-browser-games",
+   "d": "LIBERTY FOR CHROMEBOOKS!",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-14"
+   "c": "2026-12-15"
   },
   {
-   "n": "tupi-game",
-   "u": "https://github.com/ridwantamami/tupi-game",
-   "d": "🐿️ Game petualangan 3D di browser (PC & HP) – 5 dunia + boss. JavaScript + Three.js, hasil vibe coding.",
+   "n": "voxel_fc26",
+   "u": "https://github.com/xboard/voxel_fc26",
+   "d": "5v5 Soccer Game",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-14"
+   "c": "2026-12-15"
   },
   {
-   "n": "swarm-it-play",
-   "u": "https://github.com/itailiors/swarm-it-play",
-   "d": "Swarm It: free browser game (beta). Unofficial parody.",
+   "n": "earthworm-farmers-best-friend",
+   "u": "https://github.com/jonnarajkumarreddy/earthworm-farmers-best-friend",
+   "d": "A tiny earthworm helps a farmer bring dead soil back to life. Game Jam Hyderabad 2026, theme Small Beginnings.",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-14"
-  },
-  {
-   "n": "terraria-vanilla-qol-mod",
-   "u": "https://github.com/xmgzxmgz/terraria-vanilla-qol-mod",
-   "d": "Runtime QoL patch set & creation wand for vanilla Terraria 1.4.6.2 — no tModLoader, no game files replaced. Harmony injection, Chinese UI, multiplayer support.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-14"
+   "c": "2026-12-15"
   }
  ],
  "sources": {
-  "awesome": 3469,
-  "github_search": 881,
-  "evergamer": 2002
+  "awesome": 3465,
+  "github_search": 897,
+  "evergamer": 2003
  },
  "history": [
   {
@@ -211,6 +212,12 @@
    "new": 27,
    "newAll": 62,
    "total": 6129
+  },
+  {
+   "date": "2026-12-15",
+   "new": 49,
+   "newAll": 71,
+   "total": 6143
   }
  ]
 }
