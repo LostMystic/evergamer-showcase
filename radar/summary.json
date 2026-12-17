@@ -1,113 +1,113 @@
 {
- "date": "2026-12-16",
- "total": 6235,
- "new": 33,
- "newAll": 110,
- "newAI": 15,
+ "date": "2026-12-17",
+ "total": 6224,
+ "new": 32,
+ "newAll": 48,
+ "newAI": 21,
  "newEverGamer": 0,
  "top": [
   {
-   "n": "Command & Conquer: Red Alert 2 (redalert2-modern (RA2))",
-   "u": "https://github.com/meastes/redalert2-modern",
-   "d": "Native Red Alert 2 ports (Mac, iPhone, Windows) built from the redalert2-decomp rebuild at a pinned commit",
-   "s": 94,
+   "n": "10-Yard Fight",
+   "u": "https://github.com/weisserw/romatlas",
+   "s": 42,
    "t": "decompilation",
-   "c": "2026-11-24"
+   "c": "2026-10-12"
   },
   {
-   "n": "Command & Conquer: Red Alert 2 (redalert2-decomp)",
-   "u": "https://github.com/meastes/redalert2-decomp",
-   "s": 58,
-   "t": "decompilation",
-   "c": "2026-10-27"
-  },
-  {
-   "n": "Harry Potter and the Sorcerer's Stone (HP1Recomp)",
-   "u": "https://github.com/l0rd92/HP1Recomp",
-   "d": "Native recompilation for Harry Potter and the Sorcerer's Stone (PS1).",
-   "s": 14,
-   "t": "recompilation",
-   "c": "2026-10-11"
-  },
-  {
-   "n": "Um Jammer Lammy (UmJammerLammyRecomp)",
-   "u": "https://github.com/mstan/UmJammerLammyRecomp",
-   "d": "Um Jammer Lammy for Windows and Linux with rhythm timing assist, adaptive widescreen, 1080p rendering and fast resource loading.",
-   "s": 12,
-   "t": "recompilation",
-   "c": "2026-10-08"
-  },
-  {
-   "n": "Wipeout 3 Special Edition (Wipeout-3-Special-Edition-Recomp)",
-   "u": "https://github.com/mstan/Wipeout-3-Special-Edition-Recomp",
-   "d": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
-   "s": 12,
-   "t": "recompilation",
-   "c": "2026-08-16"
-  },
-  {
-   "n": "Painkiller: Black Edition (pc_decomp_pk)",
-   "u": "https://github.com/phys-winner/pc_decomp_pk",
-   "d": "Experimental Painkiller Black Edition port for Android ARM64 through static x86 recompilation.",
-   "s": 11,
-   "t": "recompilation",
-   "c": "2026-11-26"
-  },
-  {
-   "n": "Colin McRae Rally (Colin McRae Rally Modern (rea-colin-mcrae-recomp))",
-   "u": "https://github.com/akitaonrails/rea-colin-mcrae-recomp",
-   "d": "Experimental attempt at using REA to recreate the original Colin McRae Rally in Rust",
-   "s": 11,
+   "n": "AC1",
+   "u": "https://github.com/NeonLightning/AC1Recomp",
+   "d": "Recompile the original PlayStation Armored Core trilogy for Windows and Linux from your own disc images. Play Armored Core, Project Phantasma, and Master of Are",
+   "s": 10,
    "t": "recompilation",
    "ai": true,
-   "c": "2026-10-30"
+   "c": "2026-10-12"
   },
   {
-   "n": "Goemon's Great Adventure (GGA Recompiled)",
-   "u": "https://github.com/DreaXer/GGARecomp",
-   "d": "Goemon's Great Adventure Recompiled",
-   "s": 11,
-   "t": "recompilation",
+   "n": "droidipelago",
+   "u": "https://github.com/thraeg/droidipelago",
+   "d": "Unofficial: play Archipelago multiworld games on Android handhelds through DroidDeck. Not affiliated with or endorsed by Archipelago or DroidDeck.",
+   "s": 2,
+   "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-03"
+   "c": "2026-11-30"
   },
   {
-   "n": "Destruction Derby Raw (destruction-derby-raw-recomp)",
-   "u": "https://github.com/alexbeavs-ps1-ports/destruction-derby-raw-recomp",
-   "d": "Static recompilation of Destruction Derby Raw (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
-   "s": 11,
+   "n": "Virus-SaturnRecomp",
+   "u": "https://github.com/goodshepherd23/Virus-SaturnRecomp",
+   "d": "Play Hudson's Virus (Sega Saturn, 1997) in English on SaturnRecomp, all three discs. Kit: builds the runtime and makes the English discs from your own discs.",
+   "s": 2,
    "t": "recompilation",
-   "c": "2026-09-14"
+   "c": "2026-11-28"
   },
   {
-   "n": "Evil Dead: Hail to the King (Evil Dead: Hail to the King (PC))",
-   "u": "https://github.com/killersheaven/hail-to-the-king-pc",
-   "d": "A highly WIP static recompilation of the Dreamcast version of Hail to the King",
-   "s": 11,
-   "t": "recompilation",
+   "n": "peterhao2003",
+   "u": "https://github.com/peterhao2003/peterhao2003",
+   "d": "Count Carmine: The Velvet Duel - the game, backups, tests and work notes",
+   "s": 1,
+   "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-07"
+   "c": "2026-12-16"
   },
   {
-   "n": "SimCity 4 (simcity4 (pcrecomp native32))",
-   "u": "https://github.com/sp00nznet/simcity4",
-   "d": "Static recompilation of SimCity 4 Deluxe (PC) to native C on pcrecomp's native32 host. Bring your own copy.",
-   "s": 11,
-   "t": "recompilation",
-   "c": "2026-10-28"
+   "n": "ARCAVITA",
+   "u": "https://github.com/wedge1020/ARCAVITA",
+   "d": "colony building, defense, and survival game",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-14"
   },
   {
-   "n": "Command & Conquer (Tiberian Dawn for Android and Meta Quest)",
-   "u": "https://github.com/Cesarus85/Tiberian-Dawn-for-Android-and-Meta-Quest",
-   "d": "Unofficial Android and Meta Quest 3 / 3S mixed-reality port of C&C: Tiberian Dawn (1995). No game data included.",
-   "s": 11,
-   "t": "source port",
-   "c": "2026-08-21"
+   "n": "V32Racer",
+   "u": "https://github.com/wedge1020/V32Racer",
+   "d": "Vircon32 Lua-based racing game",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-11-14"
+  },
+  {
+   "n": "mochi-press",
+   "u": "https://github.com/itst1/mochi-press",
+   "d": "Press a soft 3D mochi with your trackpad pressure. Single-file Swift/SceneKit mini-game for macOS. / トラックパッドの圧力で餅をへこませる macOS ミニゲーム",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-17"
+  },
+  {
+   "n": "bully-pc",
+   "u": "https://github.com/meandmydawgcoco-collab/bully-pc",
+   "d": "Bully: Scholarship Edition (Xbox 360) on PC: one-click builder for BullyRecomp. Bring your own game, no game files.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-17"
+  },
+  {
+   "n": "cog-in-a-corp",
+   "u": "https://github.com/harrisong/cog-in-a-corp",
+   "d": "A playable 3D corporate-satire sandbox: open world, open office, closed roadmap.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-14"
+  },
+  {
+   "n": "WaterEngine",
+   "u": "https://github.com/waterdu/WaterEngine",
+   "d": "A lightweight game engine for AI-assisted development, with Lua gameplay, JSON configuration, and Filament rendering.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-17"
+  },
+  {
+   "n": "fratio",
+   "u": "https://github.com/RxVreality/fratio",
+   "d": "Shape the Steam Frame's theater screen to a flat game's real aspect ratio: 16:10, 21:9 or 32:9, picked per game in a dashboard tab.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-17"
   }
  ],
  "sources": {
-  "awesome": 3564,
-  "github_search": 900,
+  "awesome": 3553,
+  "github_search": 895,
   "evergamer": 2003
  },
  "history": [
@@ -224,6 +224,12 @@
    "new": 33,
    "newAll": 110,
    "total": 6235
+  },
+  {
+   "date": "2026-12-17",
+   "new": 32,
+   "newAll": 48,
+   "total": 6224
   }
  ]
 }
