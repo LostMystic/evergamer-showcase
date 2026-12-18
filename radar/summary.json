@@ -1,114 +1,105 @@
 {
- "date": "2026-12-17",
- "total": 6224,
- "new": 32,
- "newAll": 48,
- "newAI": 21,
- "newEverGamer": 0,
+ "date": "2026-12-18",
+ "total": 6253,
+ "new": 58,
+ "newAll": 76,
+ "newAI": 22,
+ "newEverGamer": 27,
  "top": [
   {
-   "n": "10-Yard Fight",
-   "u": "https://github.com/weisserw/romatlas",
-   "s": 42,
-   "t": "decompilation",
-   "c": "2026-10-12"
+   "n": "World of Warcraft 1.12 (benilla)",
+   "u": "https://github.com/benilla-dev/benilla",
+   "d": "A complete World of Warcraft 1.12.1 client, written from scratch in Rust and Bevy",
+   "s": 1009,
+   "t": "engine remake",
+   "c": "2026-07-24"
   },
   {
-   "n": "AC1",
-   "u": "https://github.com/NeonLightning/AC1Recomp",
-   "d": "Recompile the original PlayStation Armored Core trilogy for Windows and Linux from your own disc images. Play Armored Core, Project Phantasma, and Master of Are",
-   "s": 10,
-   "t": "recompilation",
-   "ai": true,
-   "c": "2026-10-12"
+   "n": "Port Solana",
+   "u": "https://github.com/RezAIT00/port-solana",
+   "d": "Explore a sunlit coastal megacity of the year 10,000 on foot and by flying skimmer.",
+   "s": 6,
+   "t": "new browser game",
+   "eg": "https://evergamer.com/game/x-port-solana",
+   "c": "2026-12-13"
   },
   {
-   "n": "droidipelago",
-   "u": "https://github.com/thraeg/droidipelago",
-   "d": "Unofficial: play Archipelago multiworld games on Android handhelds through DroidDeck. Not affiliated with or endorsed by Archipelago or DroidDeck.",
-   "s": 2,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-11-30"
-  },
-  {
-   "n": "Virus-SaturnRecomp",
-   "u": "https://github.com/goodshepherd23/Virus-SaturnRecomp",
-   "d": "Play Hudson's Virus (Sega Saturn, 1997) in English on SaturnRecomp, all three discs. Kit: builds the runtime and makes the English discs from your own discs.",
-   "s": 2,
-   "t": "recompilation",
-   "c": "2026-11-28"
-  },
-  {
-   "n": "peterhao2003",
-   "u": "https://github.com/peterhao2003/peterhao2003",
-   "d": "Count Carmine: The Velvet Duel - the game, backups, tests and work notes",
+   "n": "Smoove Hollow",
+   "u": "https://github.com/bonejohnson8/smoove-hollow",
+   "d": "Explore a cartoon mountain town, mine gems underground and ride the county rail.",
    "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-16"
-  },
-  {
-   "n": "ARCAVITA",
-   "u": "https://github.com/wedge1020/ARCAVITA",
-   "d": "colony building, defense, and survival game",
-   "t": "AI-made game",
-   "ai": true,
+   "t": "new browser game",
+   "eg": "https://evergamer.com/game/x-smoove-hollow",
    "c": "2026-12-14"
   },
   {
-   "n": "V32Racer",
-   "u": "https://github.com/wedge1020/V32Racer",
-   "d": "Vircon32 Lua-based racing game",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-11-14"
+   "n": "Aftershock",
+   "u": "https://evergamer.com/game/x-aftershock",
+   "d": "Rocket a destructible city apart in first person, alone or with up to 10 players.",
+   "t": "new browser game",
+   "eg": "https://evergamer.com/game/x-aftershock"
   },
   {
-   "n": "mochi-press",
-   "u": "https://github.com/itst1/mochi-press",
-   "d": "Press a soft 3D mochi with your trackpad pressure. Single-file Swift/SceneKit mini-game for macOS. / トラックパッドの圧力で餅をへこませる macOS ミニゲーム",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-17"
+   "n": "Ashen Bell III",
+   "u": "https://evergamer.com/game/x-ashen-bell-iii",
+   "d": "An open-world medieval RPG: ride out of a walled city on horseback to recover a bell.",
+   "t": "new browser game",
+   "eg": "https://evergamer.com/game/x-ashen-bell-iii"
   },
   {
-   "n": "bully-pc",
-   "u": "https://github.com/meandmydawgcoco-collab/bully-pc",
-   "d": "Bully: Scholarship Edition (Xbox 360) on PC: one-click builder for BullyRecomp. Bring your own game, no game files.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-17"
+   "n": "BLACK RAIN: Requiem",
+   "u": "https://evergamer.com/game/x-black-rain-requiem",
+   "d": "Hold a burning old-town street against waves of zombies in the rain.",
+   "t": "new browser game",
+   "eg": "https://evergamer.com/game/x-black-rain-requiem"
   },
   {
-   "n": "cog-in-a-corp",
-   "u": "https://github.com/harrisong/cog-in-a-corp",
-   "d": "A playable 3D corporate-satire sandbox: open world, open office, closed roadmap.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-14"
+   "n": "Blackwater: The Crossing",
+   "u": "https://evergamer.com/game/x-blackwater-the-crossing",
+   "d": "Row a small boat across a stormy lake to the lighthouse, and hold on.",
+   "t": "new browser game",
+   "eg": "https://evergamer.com/game/x-blackwater-the-crossing"
   },
   {
-   "n": "WaterEngine",
-   "u": "https://github.com/waterdu/WaterEngine",
-   "d": "A lightweight game engine for AI-assisted development, with Lua gameplay, JSON configuration, and Filament rendering.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-17"
+   "n": "Corvin '56",
+   "u": "https://evergamer.com/game/x-corvin-56",
+   "d": "Hold Corvin Passage in Budapest on 4 November 1956, in first person.",
+   "t": "new browser game",
+   "eg": "https://evergamer.com/game/x-corvin-56"
   },
   {
-   "n": "fratio",
-   "u": "https://github.com/RxVreality/fratio",
-   "d": "Shape the Steam Frame's theater screen to a flat game's real aspect ratio: 16:10, 21:9 or 32:9, picked per game in a dashboard tab.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-17"
+   "n": "Formula Racer",
+   "u": "https://evergamer.com/game/x-formula-racer",
+   "d": "Race a formula car around a floodlit street circuit, against bots or live players.",
+   "t": "new browser game",
+   "eg": "https://evergamer.com/game/x-formula-racer"
+  },
+  {
+   "n": "Foundry Shift",
+   "u": "https://evergamer.com/game/x-foundry-shift",
+   "d": "A 6v6 robot shooter in an industrial port: steal the core and carry it home.",
+   "t": "new browser game",
+   "eg": "https://evergamer.com/game/x-foundry-shift"
+  },
+  {
+   "n": "Highvale",
+   "u": "https://evergamer.com/game/x-highvale",
+   "d": "Pick one of 24 cars and drive a mountain valley under six skies.",
+   "t": "new browser game",
+   "eg": "https://evergamer.com/game/x-highvale"
+  },
+  {
+   "n": "Keyboard Skies",
+   "u": "https://evergamer.com/game/x-keyboard-skies",
+   "d": "Run a goggled rabbit courier across giant floating keyboards in the sky.",
+   "t": "new browser game",
+   "eg": "https://evergamer.com/game/x-keyboard-skies"
   }
  ],
  "sources": {
-  "awesome": 3553,
-  "github_search": 895,
-  "evergamer": 2003
+  "awesome": 3547,
+  "github_search": 900,
+  "evergamer": 2031
  },
  "history": [
   {
@@ -230,6 +221,12 @@
    "new": 32,
    "newAll": 48,
    "total": 6224
+  },
+  {
+   "date": "2026-12-18",
+   "new": 58,
+   "newAll": 76,
+   "total": 6253
   }
  ]
 }
