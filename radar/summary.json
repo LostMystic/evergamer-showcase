@@ -1,104 +1,113 @@
 {
- "date": "2026-12-18",
- "total": 6253,
- "new": 58,
- "newAll": 76,
- "newAI": 22,
- "newEverGamer": 27,
+ "date": "2026-12-19",
+ "total": 6263,
+ "new": 39,
+ "newAll": 62,
+ "newAI": 21,
+ "newEverGamer": 0,
  "top": [
   {
-   "n": "World of Warcraft 1.12 (benilla)",
-   "u": "https://github.com/benilla-dev/benilla",
-   "d": "A complete World of Warcraft 1.12.1 client, written from scratch in Rust and Bevy",
-   "s": 1009,
-   "t": "engine remake",
-   "c": "2026-07-24"
+   "n": "openQ4",
+   "u": "https://github.com/DarkMatter-Productions/openQ4",
+   "d": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, ",
+   "s": 259,
+   "t": "source port",
+   "c": "2026-02-04"
   },
   {
-   "n": "Port Solana",
-   "u": "https://github.com/RezAIT00/port-solana",
-   "d": "Explore a sunlit coastal megacity of the year 10,000 on foot and by flying skimmer.",
-   "s": 6,
-   "t": "new browser game",
-   "eg": "https://evergamer.com/game/x-port-solana",
-   "c": "2026-12-13"
+   "n": "Doom (Nugget Doom)",
+   "u": "https://github.com/MrAlaux/Nugget-Doom",
+   "d": "Nugget Doom is a Doom source port forked from Woof! with additional features.",
+   "s": 133,
+   "t": "source port",
+   "c": "2021-08-31"
   },
   {
-   "n": "Smoove Hollow",
-   "u": "https://github.com/bonejohnson8/smoove-hollow",
-   "d": "Explore a cartoon mountain town, mine gems underground and ride the county rail.",
+   "n": "Beast Wars: Transformers",
+   "u": "https://github.com/ONLYUSEmeFEET/beast-wars-recomp",
+   "d": "Windows 11 native revival & multiplayer recomp for Beast Wars: Transformers (1998 PC)",
+   "s": 2,
+   "t": "recompilation",
+   "ai": true,
+   "c": "2026-12-10"
+  },
+  {
+   "n": "heartbeat-games",
+   "u": "https://github.com/Jack-s-Urban-Meeting-Place/heartbeat-games",
+   "d": "Cooperative movement games for kids, played with Polar Verity Sense wrist sensors, a Stream Deck and a big screen. Runs in Chrome from a plain folder.",
    "s": 1,
-   "t": "new browser game",
-   "eg": "https://evergamer.com/game/x-smoove-hollow",
-   "c": "2026-12-14"
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-11-04"
   },
   {
-   "n": "Aftershock",
-   "u": "https://evergamer.com/game/x-aftershock",
-   "d": "Rocket a destructible city apart in first person, alone or with up to 10 players.",
-   "t": "new browser game",
-   "eg": "https://evergamer.com/game/x-aftershock"
+   "n": "rose-garden",
+   "u": "https://github.com/dodontommy/rose-garden",
+   "d": "Rose Garden: a native PC version of Cave's arcade shooter Ibara, by static recompilation. No game data.",
+   "s": 1,
+   "t": "recompilation",
+   "c": "2026-12-19"
   },
   {
-   "n": "Ashen Bell III",
-   "u": "https://evergamer.com/game/x-ashen-bell-iii",
-   "d": "An open-world medieval RPG: ride out of a walled city on horseback to recover a bell.",
-   "t": "new browser game",
-   "eg": "https://evergamer.com/game/x-ashen-bell-iii"
+   "n": "vibe-pets",
+   "u": "https://github.com/tolgasumer/vibe-pets",
+   "d": "A tiny work-fed pet game for Claude Code and OpenCode. One pet, one boss, three rolls; local only, no tokens spent on play.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-09"
   },
   {
-   "n": "BLACK RAIN: Requiem",
-   "u": "https://evergamer.com/game/x-black-rain-requiem",
-   "d": "Hold a burning old-town street against waves of zombies in the rain.",
-   "t": "new browser game",
-   "eg": "https://evergamer.com/game/x-black-rain-requiem"
+   "n": "awesome-gpt-6.3-astra-game",
+   "u": "https://github.com/chloemflowers/awesome-gpt-6.3-astra-game",
+   "d": "GPT-6.3 Astra 玩法大全（143 款离线即玩游戏库，每日自动收录）",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-19"
   },
   {
-   "n": "Blackwater: The Crossing",
-   "u": "https://evergamer.com/game/x-blackwater-the-crossing",
-   "d": "Row a small boat across a stormy lake to the lighthouse, and hold on.",
-   "t": "new browser game",
-   "eg": "https://evergamer.com/game/x-blackwater-the-crossing"
+   "n": "bckings2",
+   "u": "https://github.com/infinity390/bckings2",
+   "d": "3d video game",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-19"
   },
   {
-   "n": "Corvin '56",
-   "u": "https://evergamer.com/game/x-corvin-56",
-   "d": "Hold Corvin Passage in Budapest on 4 November 1956, in first person.",
-   "t": "new browser game",
-   "eg": "https://evergamer.com/game/x-corvin-56"
+   "n": "rainshift",
+   "u": "https://github.com/Tron-05/rainshift",
+   "d": "Rainshift cyberpunk game vibe coded by GPT6.3 Astra medium",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-18"
   },
   {
-   "n": "Formula Racer",
-   "u": "https://evergamer.com/game/x-formula-racer",
-   "d": "Race a formula car around a floodlit street circuit, against bots or live players.",
-   "t": "new browser game",
-   "eg": "https://evergamer.com/game/x-formula-racer"
+   "n": "open-game-protocol",
+   "u": "https://github.com/OrbisLoom/open-game-protocol",
+   "d": "Zero-dependency universal open protocol & reference engine for AI-era 3D game workbenches and runtimes (ogp://, binary GLB contract, 9-slice UI theme, OGCP Engi",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-18"
   },
   {
-   "n": "Foundry Shift",
-   "u": "https://evergamer.com/game/x-foundry-shift",
-   "d": "A 6v6 robot shooter in an industrial port: steal the core and carry it home.",
-   "t": "new browser game",
-   "eg": "https://evergamer.com/game/x-foundry-shift"
+   "n": "game-table",
+   "u": "https://github.com/gucere/game-table",
+   "d": "Free browser games: play solo, pass one device around, or play online with friends peer to peer. English / Türkçe.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-11-14"
   },
   {
-   "n": "Highvale",
-   "u": "https://evergamer.com/game/x-highvale",
-   "d": "Pick one of 24 cars and drive a mountain valley under six skies.",
-   "t": "new browser game",
-   "eg": "https://evergamer.com/game/x-highvale"
-  },
-  {
-   "n": "Keyboard Skies",
-   "u": "https://evergamer.com/game/x-keyboard-skies",
-   "d": "Run a goggled rabbit courier across giant floating keyboards in the sky.",
-   "t": "new browser game",
-   "eg": "https://evergamer.com/game/x-keyboard-skies"
+   "n": "The_Hollow_Throne",
+   "u": "https://github.com/druhardua/The_Hollow_Throne",
+   "d": "A solo far-future throne-war strategy game. Built in Vibe Coding for Nonprofits.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-18"
   }
  ],
  "sources": {
-  "awesome": 3547,
-  "github_search": 900,
+  "awesome": 3543,
+  "github_search": 912,
   "evergamer": 2031
  },
  "history": [
@@ -227,6 +236,12 @@
    "new": 58,
    "newAll": 76,
    "total": 6253
+  },
+  {
+   "date": "2026-12-19",
+   "new": 39,
+   "newAll": 62,
+   "total": 6263
   }
  ]
 }
