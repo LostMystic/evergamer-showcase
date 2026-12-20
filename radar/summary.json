@@ -1,113 +1,113 @@
 {
- "date": "2026-12-19",
- "total": 6263,
- "new": 39,
- "newAll": 62,
- "newAI": 21,
+ "date": "2026-12-20",
+ "total": 6249,
+ "new": 26,
+ "newAll": 57,
+ "newAI": 18,
  "newEverGamer": 0,
  "top": [
   {
-   "n": "openQ4",
-   "u": "https://github.com/DarkMatter-Productions/openQ4",
-   "d": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, ",
-   "s": 259,
-   "t": "source port",
-   "c": "2026-02-04"
+   "n": "Grand Theft Auto IV",
+   "u": "https://github.com/master4824/gta4-reversed",
+   "d": "Open-source C++20 reverse engineering and runtime reimplementation of GTA IV (1.0.7.0 x86)",
+   "s": 28,
+   "t": "engine remake",
+   "c": "2026-11-15"
   },
   {
-   "n": "Doom (Nugget Doom)",
-   "u": "https://github.com/MrAlaux/Nugget-Doom",
-   "d": "Nugget Doom is a Doom source port forked from Woof! with additional features.",
-   "s": 133,
-   "t": "source port",
-   "c": "2021-08-31"
-  },
-  {
-   "n": "Beast Wars: Transformers",
-   "u": "https://github.com/ONLYUSEmeFEET/beast-wars-recomp",
-   "d": "Windows 11 native revival & multiplayer recomp for Beast Wars: Transformers (1998 PC)",
-   "s": 2,
+   "n": "DD2Recomp",
+   "u": "https://github.com/gabbycat4/DD2Recomp",
+   "d": "Double Dragon II (NES) recompiled for Linux: 240 pictures a second, still softening for LED/LCD monitors, soft camera, gliding characters, no sprite flicker. Ea",
+   "s": 6,
    "t": "recompilation",
-   "ai": true,
-   "c": "2026-12-10"
+   "c": "2026-11-12"
   },
   {
-   "n": "heartbeat-games",
-   "u": "https://github.com/Jack-s-Urban-Meeting-Place/heartbeat-games",
-   "d": "Cooperative movement games for kids, played with Polar Verity Sense wrist sensors, a Stream Deck and a big screen. Runs in Chrome from a plain folder.",
+   "n": "Su-25 Stormovik (DOS, C17 reimplementation)",
+   "u": "https://github.com/paran01d/sturmovik",
+   "d": "A faithful C17 + SDL3 reimplementation of the DOS flight sim Su-25 Stormovik for Linux (bring your own game data)",
+   "s": 4,
+   "t": "engine remake",
+   "ai": true,
+   "c": "2026-11-28"
+  },
+  {
+   "n": "Yuki-no-Hi",
+   "u": "https://github.com/Recompost/Yuki-no-Hi",
+   "d": "Static recompilation of D2 (Dreamcast, USA) for Windows. Bring your own discs.",
+   "s": 4,
+   "t": "recompilation",
+   "c": "2026-12-20"
+  },
+  {
+   "n": "awesome-games",
+   "u": "https://github.com/buttercannfly/awesome-games",
+   "d": "Curated directory of browser/HTML5, indie, AI-built & open-source games with automated CI link and repo health checks.",
    "s": 1,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-04"
-  },
-  {
-   "n": "rose-garden",
-   "u": "https://github.com/dodontommy/rose-garden",
-   "d": "Rose Garden: a native PC version of Cave's arcade shooter Ibara, by static recompilation. No game data.",
-   "s": 1,
-   "t": "recompilation",
    "c": "2026-12-19"
   },
   {
-   "n": "vibe-pets",
-   "u": "https://github.com/tolgasumer/vibe-pets",
-   "d": "A tiny work-fed pet game for Claude Code and OpenCode. One pet, one boss, three rolls; local only, no tokens spent on play.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-09"
-  },
-  {
-   "n": "awesome-gpt-6.3-astra-game",
-   "u": "https://github.com/chloemflowers/awesome-gpt-6.3-astra-game",
-   "d": "GPT-6.3 Astra 玩法大全（143 款离线即玩游戏库，每日自动收录）",
+   "n": "synthesis",
+   "u": "https://github.com/joshspsuedonym/synthesis",
+   "d": "A browser grand strategy game of classes and contradictions, 1900–2050",
    "t": "AI-made game",
    "ai": true,
    "c": "2026-12-19"
   },
   {
-   "n": "bckings2",
-   "u": "https://github.com/infinity390/bckings2",
-   "d": "3d video game",
+   "n": "HULLABAHUE",
+   "u": "https://github.com/wedge1020/HULLABAHUE",
+   "d": "A falling-pair color game",
    "t": "AI-made game",
    "ai": true,
    "c": "2026-12-19"
   },
   {
-   "n": "rainshift",
-   "u": "https://github.com/Tron-05/rainshift",
-   "d": "Rainshift cyberpunk game vibe coded by GPT6.3 Astra medium",
+   "n": "cost-snake",
+   "u": "https://github.com/vv8446931264-max/cost-snake",
+   "d": "COST SNAKE: classic Snake where the snake is your cloud bill. Learn real AWS and AI cost-saving techniques in a 2-minute game. Built with Claude Code.",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-18"
+   "c": "2026-12-20"
   },
   {
-   "n": "open-game-protocol",
-   "u": "https://github.com/OrbisLoom/open-game-protocol",
-   "d": "Zero-dependency universal open protocol & reference engine for AI-era 3D game workbenches and runtimes (ogp://, binary GLB contract, 9-slice UI theme, OGCP Engi",
+   "n": "cyberpunk-night-city-3d-game",
+   "u": "https://github.com/shunichi19990314-oss/cyberpunk-night-city-3d-game",
+   "d": "Cyberpunk — Night City 3D: playable browser game (Arena AI / GPT-6.3 Astra)",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-18"
+   "c": "2026-12-19"
   },
   {
-   "n": "game-table",
-   "u": "https://github.com/gucere/game-table",
-   "d": "Free browser games: play solo, pass one device around, or play online with friends peer to peer. English / Türkçe.",
+   "n": "getaway",
+   "u": "https://github.com/joshspsuedonym/getaway",
+   "d": "A survival strategy game of robbers and inspectors: plan heists, launder the money, stay ahead of the police",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-11-14"
+   "c": "2026-12-20"
   },
   {
-   "n": "The_Hollow_Throne",
-   "u": "https://github.com/druhardua/The_Hollow_Throne",
-   "d": "A solo far-future throne-war strategy game. Built in Vibe Coding for Nonprofits.",
+   "n": "shy-sofari",
+   "u": "https://github.com/sofia-scibilia/shy-sofari",
+   "d": "Shy Sofari — a variation on Shy Safari (teacher.dev). A classroom voice game vibe-coded in Google AI Studio, reviewed and tested.",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-18"
+   "c": "2026-12-20"
+  },
+  {
+   "n": "mystery",
+   "u": "https://github.com/chinface/mystery",
+   "d": "clone of a well known board game",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-20"
   }
  ],
  "sources": {
-  "awesome": 3543,
-  "github_search": 912,
+  "awesome": 3535,
+  "github_search": 898,
   "evergamer": 2031
  },
  "history": [
@@ -242,6 +242,12 @@
    "new": 39,
    "newAll": 62,
    "total": 6263
+  },
+  {
+   "date": "2026-12-20",
+   "new": 26,
+   "newAll": 57,
+   "total": 6249
   }
  ]
 }
