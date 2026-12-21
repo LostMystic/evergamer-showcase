@@ -1,113 +1,117 @@
 {
- "date": "2026-12-20",
- "total": 6249,
- "new": 26,
- "newAll": 57,
- "newAI": 18,
+ "date": "2026-12-21",
+ "total": 6265,
+ "new": 30,
+ "newAll": 78,
+ "newAI": 21,
  "newEverGamer": 0,
  "top": [
   {
-   "n": "Grand Theft Auto IV",
-   "u": "https://github.com/master4824/gta4-reversed",
-   "d": "Open-source C++20 reverse engineering and runtime reimplementation of GTA IV (1.0.7.0 x86)",
-   "s": 28,
-   "t": "engine remake",
-   "c": "2026-11-15"
-  },
-  {
-   "n": "DD2Recomp",
-   "u": "https://github.com/gabbycat4/DD2Recomp",
-   "d": "Double Dragon II (NES) recompiled for Linux: 240 pictures a second, still softening for LED/LCD monitors, soft camera, gliding characters, no sprite flicker. Ea",
-   "s": 6,
-   "t": "recompilation",
-   "c": "2026-11-12"
-  },
-  {
-   "n": "Su-25 Stormovik (DOS, C17 reimplementation)",
-   "u": "https://github.com/paran01d/sturmovik",
-   "d": "A faithful C17 + SDL3 reimplementation of the DOS flight sim Su-25 Stormovik for Linux (bring your own game data)",
-   "s": 4,
+   "n": "Jak and Daxter: The Precursor Legacy (JakAndDaxter-Quest-VR)",
+   "u": "https://github.com/MeWhenINameMyself/JakAndDaxter-Quest-VR",
+   "d": "Unofficial VR port of the Jak and Daxter trilogy (PS2): Jak and Daxter, Jak II and Jak 3, standalone on Meta Quest and on PC VR (SteamVR, Link, Virtual Desktop)",
+   "s": 11,
    "t": "engine remake",
    "ai": true,
-   "c": "2026-11-28"
+   "c": "2026-11-14"
   },
   {
-   "n": "Yuki-no-Hi",
-   "u": "https://github.com/Recompost/Yuki-no-Hi",
-   "d": "Static recompilation of D2 (Dreamcast, USA) for Windows. Bring your own discs.",
+   "n": "Alundra",
+   "u": "https://github.com/Benexdrake/Alundra-Recomp",
+   "d": "PSX static recompilation of Alundra (US) with 16:9 widescreen. No game data included.",
+   "s": 8,
+   "t": "recompilation",
+   "ai": true,
+   "c": "2026-11-21"
+  },
+  {
+   "n": "Blast Corps",
+   "u": "https://github.com/Doridian/DozerEncore",
+   "d": "A Blast Corps decompilation/port",
+   "s": 6,
+   "t": "decompilation",
+   "ai": true,
+   "c": "2026-09-09"
+  },
+  {
+   "n": "claudia",
+   "u": "https://github.com/mykhailychmykola/claudia",
+   "d": "Computer vision had Lenna. Vibe coding has Claudia. A desktop pet for Codex.",
+   "s": 5,
+   "t": "remake",
+   "c": "2026-12-21"
+  },
+  {
+   "n": "Bomberman 64",
+   "u": "https://github.com/Doridian/Fuse64",
+   "d": "A Bomberman64 decompilation/port",
    "s": 4,
+   "t": "decompilation",
+   "ai": true,
+   "c": "2026-10-21"
+  },
+  {
+   "n": "NightmareOnElmStreetRecomp",
+   "u": "https://github.com/fredwurd/NightmareOnElmStreetRecomp",
+   "d": "A native Windows port of A Nightmare on Elm Street (USA) for the NES, made by static recompilation with NESRecomp. No game ROM is included.",
+   "s": 3,
    "t": "recompilation",
    "c": "2026-12-20"
   },
   {
-   "n": "awesome-games",
-   "u": "https://github.com/buttercannfly/awesome-games",
-   "d": "Curated directory of browser/HTML5, indie, AI-built & open-source games with automated CI link and repo health checks.",
+   "n": "awesome-astra-games",
+   "u": "https://github.com/aigameshq/awesome-astra-games",
+   "d": "Curated directory of 334 AI browser games, 3D WebGL demos & vibe-coded projects from the Astra community, including games made with OpenAI GPT-6.3 Astra and GPT",
    "s": 1,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-19"
+   "c": "2026-12-20"
   },
   {
-   "n": "synthesis",
-   "u": "https://github.com/joshspsuedonym/synthesis",
-   "d": "A browser grand strategy game of classes and contradictions, 1900–2050",
+   "n": "WAISAD",
+   "u": "https://github.com/mtg101/WAISAD",
+   "d": "You tell the story of a journey, and the world builds itself around the next corner. A narrative world-building game in Godot 4, made by AI models running local",
+   "s": 1,
    "t": "AI-made game",
    "ai": true,
+   "c": "2026-12-04"
+  },
+  {
+   "n": "London-Seirei-Tanteidan-Recompiled",
+   "u": "https://github.com/akaboshi2234/London-Seirei-Tanteidan-Recompiled",
+   "d": "Fan-made native port of London Seirei Tanteidan (PS1, Japan). Bring your own disc: it builds and runs on Windows and Linux, in English, Japanese and Portuguese ",
+   "s": 1,
+   "t": "recompilation",
    "c": "2026-12-19"
   },
   {
-   "n": "HULLABAHUE",
-   "u": "https://github.com/wedge1020/HULLABAHUE",
-   "d": "A falling-pair color game",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-19"
+   "n": "GrandTheftAutoRecomp",
+   "u": "https://github.com/BenGlut/GrandTheftAutoRecomp",
+   "d": "Native PC/Mac port of Grand Theft Auto (PS1, PAL) built with psxrecomp. Bring your own disc; no game data included.",
+   "s": 1,
+   "t": "recompilation",
+   "c": "2026-12-20"
   },
   {
-   "n": "cost-snake",
-   "u": "https://github.com/vv8446931264-max/cost-snake",
-   "d": "COST SNAKE: classic Snake where the snake is your cloud bill. Learn real AWS and AI cost-saving techniques in a 2-minute game. Built with Claude Code.",
+   "n": "game-accessibility-mod-primer",
+   "u": "https://github.com/aradix85/game-accessibility-mod-primer",
+   "d": "Best practices for screen-reader mods for video games",
    "t": "AI-made game",
    "ai": true,
    "c": "2026-12-20"
   },
   {
-   "n": "cyberpunk-night-city-3d-game",
-   "u": "https://github.com/shunichi19990314-oss/cyberpunk-night-city-3d-game",
-   "d": "Cyberpunk — Night City 3D: playable browser game (Arena AI / GPT-6.3 Astra)",
+   "n": "woodstick",
+   "u": "https://github.com/JanNash/woodstick",
+   "d": "A first-person browser sandbox set at the Woodstock festival in August 1969. Wander the hill among stick figures, hear the bands drift across the field and chat",
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-19"
-  },
-  {
-   "n": "getaway",
-   "u": "https://github.com/joshspsuedonym/getaway",
-   "d": "A survival strategy game of robbers and inspectors: plan heists, launder the money, stay ahead of the police",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-20"
-  },
-  {
-   "n": "shy-sofari",
-   "u": "https://github.com/sofia-scibilia/shy-sofari",
-   "d": "Shy Sofari — a variation on Shy Safari (teacher.dev). A classroom voice game vibe-coded in Google AI Studio, reviewed and tested.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-20"
-  },
-  {
-   "n": "mystery",
-   "u": "https://github.com/chinface/mystery",
-   "d": "clone of a well known board game",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-20"
+   "c": "2026-12-21"
   }
  ],
  "sources": {
-  "awesome": 3535,
-  "github_search": 898,
+  "awesome": 3536,
+  "github_search": 905,
   "evergamer": 2031
  },
  "history": [
@@ -248,6 +252,12 @@
    "new": 26,
    "newAll": 57,
    "total": 6249
+  },
+  {
+   "date": "2026-12-21",
+   "new": 30,
+   "newAll": 78,
+   "total": 6265
   }
  ]
 }
