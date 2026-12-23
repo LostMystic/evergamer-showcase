@@ -1,112 +1,114 @@
 {
- "date": "2026-12-22",
- "total": 6260,
- "new": 28,
- "newAll": 65,
- "newAI": 18,
- "newEverGamer": 0,
+ "date": "2026-12-23",
+ "total": 6313,
+ "new": 61,
+ "newAll": 148,
+ "newAI": 34,
+ "newEverGamer": 1,
  "top": [
   {
-   "n": "the-pile",
-   "u": "https://github.com/Rikinshah787/the-pile",
-   "d": "I use Opus 5.6 and made One clay tower, made of everyone who fell. A multiplayer 3D climbing game in Rust and three.js. Fall in it and you become a commit.",
-   "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-21"
+   "n": "OpenYAMM",
+   "u": "https://github.com/pjasicek/openyamm",
+   "d": "Open-source C++20 remake of Might and Magic 6 to 8",
+   "s": 318,
+   "t": "engine rebuild",
+   "eg": "https://evergamer.com/game/x-openyamm",
+   "c": "2026-03-18"
   },
   {
-   "n": "blr-highway-rush",
-   "u": "https://github.com/rajarshichakraborti/blr-highway-rush",
-   "d": "Browser racing game set on Bengaluru ring roads, flyovers and the KIA airport highway. Includes custom routes, a used-car garage and radio for mobile and deskto",
-   "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-15"
-  },
-  {
-   "n": "fcm26-linux",
-   "u": "https://github.com/eduardoaugustolb/fcm26-linux",
-   "d": "Recompilação estática experimental de rotinas do FCM26 para Linux x86-64 a partir dos binários ARM64 locais, com verificação diferencial ARMv7 e ARM64.",
-   "s": 1,
-   "t": "recompilation",
-   "c": "2026-12-04"
-  },
-  {
-   "n": "abyssal",
-   "u": "https://github.com/Kolya62/abyssal",
-   "d": "A Rust reimplementation of the Barotrauma engine (requires the original game)",
-   "s": 1,
+   "n": "Enter the Matrix (Enter the Matrix Remastered)",
+   "u": "https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered",
+   "d": "Native PC port of Enter the Matrix (original Xbox): ultrawide, frame generation, free camera, HD textures, DualSense support. Bring your own game.",
+   "s": 116,
    "t": "engine remake",
-   "c": "2026-12-21"
+   "ai": true,
+   "c": "2026-12-19"
   },
   {
-   "n": "fps3d",
-   "u": "https://github.com/KangSungTae/fps3d",
-   "d": "게임 개발을 모르는 사람이 AI 팀과 어디까지 만들 수 있나 — 브라우저 로우폴리 3D 웨이브 FPS (Three.js)",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-18"
+   "n": "MechCommander Gold (MechCommander Gold Rebuild)",
+   "u": "https://github.com/telltaleatheist/mechcommander-re",
+   "d": "MechCommander Gold rebuilt to run natively on modern Windows, macOS and Linux, from your own copy of the game.",
+   "s": 19,
+   "t": "decompilation",
+   "c": "2026-12-01"
   },
   {
-   "n": "game-mini-ppkn",
-   "u": "https://github.com/IbnuFathah/game-mini-ppkn",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-15"
+   "n": "American McGee's Alice (American McGee's Alice PS Vita port)",
+   "u": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port",
+   "d": "Native PlayStation Vita port of American McGee's Alice (2000) (based on Wemino/Alice1-decomp)",
+   "s": 15,
+   "t": "source port",
+   "c": "2026-11-16"
   },
   {
-   "n": "meadow-survivor-3d",
-   "u": "https://github.com/tanloc10203/meadow-survivor-3d",
-   "d": "Meadowfall - Ultra-optimized 3D low-poly web survivor game built with Three.js",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-18"
+   "n": "Teenage Mutant Ninja Turtles IV: Turtles in Time (TMNT IV: Turtles in Time PC Recomp)",
+   "u": "https://github.com/emanuelcnjunior/TMNT-IV-Turtles-in-Time-PC-Recomp",
+   "d": "Teenage Mutant Ninja Turtles IV -Turtles in Time (PC Recomp)",
+   "s": 14,
+   "t": "recompilation",
+   "c": "2026-10-27"
   },
   {
-   "n": "Apex",
-   "u": "https://github.com/hlhippo777-hue/Apex",
-   "d": "A small vibe coded game",
-   "t": "AI-made game",
+   "n": "Civilization V (civ5-decomp)",
+   "u": "https://github.com/JahsiasWhite/civ5-decomp",
+   "s": 14,
+   "t": "decompilation",
    "ai": true,
-   "c": "2026-12-22"
+   "c": "2026-11-15"
   },
   {
-   "n": "Farm-RPG-Code-Archive",
-   "u": "https://github.com/Natsulus/Farm-RPG-Code-Archive",
-   "d": "Archive of code I've written for Farm RPG up until I quit.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-22"
+   "n": "SimCity 4 (SimCity4-Decomp)",
+   "u": "https://github.com/ploppable-llama/SimCity4-Decomp",
+   "d": "A byte-identical decompilation of SimCity 4. Unaffiliated with Electronic Arts, trademarks and copyright remain with their owners. Go buy the game.",
+   "s": 13,
+   "t": "decompilation",
+   "c": "2026-12-03"
   },
   {
-   "n": "TRAVGame",
-   "u": "https://github.com/TheRealTRAV/TRAVGame",
-   "d": "TRAVGame — browser game, multiplayer server, container deploy pipeline",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-22"
+   "n": "NFL Blitz 2000 (New Blitz 2027)",
+   "u": "https://github.com/blitzrecomp/newblitz",
+   "d": "New Blitz 2027: NFL Blitz 2000 rebuilt to run natively (N64Recomp). Bring your own cartridge.",
+   "s": 12,
+   "t": "recompilation",
+   "c": "2026-11-15"
   },
   {
-   "n": "caffeinate",
-   "u": "https://github.com/joshspsuedonym/caffeinate",
-   "d": "A free ten-minute daily routine for your mind: check in, breathe, adaptive brain games, reflect, do one thing. Private and offline.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-20"
+   "n": "Max Payne 2: The Fall of Max Payne (MPayne2-nx)",
+   "u": "https://github.com/maafeu/MPayne2-nx",
+   "d": "Max Payne 2 (Xbox) static recompilation port for Nintendo Switch and PC. The game is not included: build from your own disc.",
+   "s": 12,
+   "t": "recompilation",
+   "c": "2026-11-25"
   },
   {
-   "n": "pixel-grove",
-   "u": "https://github.com/goemon-labs/pixel-grove",
-   "d": "Zero images. 15,000 animated pixel art sprites in pure JavaScript (3,000 subjects x 5 styles, 12fps, CC0).",
-   "t": "AI-made game",
+   "n": "Ghosts 'n Goblins (gng-recomp)",
+   "u": "https://github.com/patxetes/gng-recomp",
+   "d": "Native Linux port of the arcade Ghosts'n Goblins (Capcom, 1985), statically recompiled from the original 6809 code",
+   "s": 11,
+   "t": "recompilation",
+   "c": "2026-12-02"
+  },
+  {
+   "n": "Crusader of Centy (Crusader of Centy Recomp)",
+   "u": "https://github.com/OriginalSwayze/crusader-of-centy-recomp",
+   "d": "Static recompilation of Crusader of Centy (Mega Drive) to native PC, with HD and widescreen extras",
+   "s": 11,
+   "t": "recompilation",
    "ai": true,
-   "c": "2026-12-21"
+   "c": "2026-11-11"
+  },
+  {
+   "n": "Terep2 (Deformers) (Terep2-RE (TeREp2))",
+   "u": "https://github.com/harrison3000/terep2-re",
+   "d": "Manual, human-made reverse engineering of the Terep2 demo",
+   "s": 11,
+   "t": "source port",
+   "c": "2026-01-20"
   }
  ],
  "sources": {
-  "awesome": 3520,
-  "github_search": 913,
+  "awesome": 3600,
+  "github_search": 890,
   "evergamer": 2031
  },
  "history": [
@@ -259,6 +261,12 @@
    "new": 28,
    "newAll": 65,
    "total": 6260
+  },
+  {
+   "date": "2026-12-23",
+   "new": 61,
+   "newAll": 148,
+   "total": 6313
   }
  ]
 }
