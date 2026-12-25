@@ -1,114 +1,118 @@
 {
- "date": "2026-12-24",
- "total": 6345,
- "new": 45,
- "newAll": 75,
- "newAI": 34,
+ "date": "2026-12-25",
+ "total": 6367,
+ "new": 60,
+ "newAll": 97,
+ "newAI": 47,
  "newEverGamer": 0,
  "top": [
   {
-   "n": "FinalBurn Neo",
-   "u": "https://github.com/finalburnneo/FBNeo",
-   "d": "FinalBurn Neo - We are Team FBNeo.",
-   "s": 1622,
-   "t": "decompilation",
-   "ai": true,
-   "c": "2019-04-29"
+   "n": "openQ4",
+   "u": "https://github.com/SLOPGATE/openQ4",
+   "d": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, ",
+   "s": 266,
+   "t": "source port",
+   "c": "2026-02-04"
   },
   {
-   "n": "pi-coffee-v2",
-   "u": "https://github.com/awangs1986/pi-coffee-v2",
-   "d": "Self-hosted AI agent collaboration platform for small software teams and game studios. Multi-user workspaces, Pi & Codex, remote development, Git workflows and ",
-   "s": 4,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-23"
-  },
-  {
-   "n": "berzerk-project",
-   "u": "https://github.com/p-man-pa/berzerk-project",
-   "d": "A remake of the classic Berzerk arcade game for 64K Atari XL/XE computers, developed using Mad Pascal and 6502 assembly.",
-   "s": 2,
-   "t": "remake",
-   "c": "2026-12-13"
-  },
-  {
-   "n": "nopop",
-   "u": "https://github.com/Maximozzilla/nopop",
-   "d": "NoPop — ad-free games and apps. No ads. No popups. Just play.",
-   "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-23"
-  },
-  {
-   "n": "yorae-breath-of-fire-iv-recomp",
-   "u": "https://github.com/richenberg/yorae-breath-of-fire-iv-recomp",
-   "d": "Yorae Project: a Breath of Fire IV recomp for PC. A native Windows port of the PS1 game by static recompilation, with real widescreen, an HD-2D look, an options",
-   "s": 1,
+   "n": "Batman: Arkham Asylum",
+   "u": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp",
+   "d": "Native Android ARM64 port of Batman: Arkham Asylum (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
+   "s": 24,
    "t": "recompilation",
+   "ai": true,
+   "c": "2026-12-16"
+  },
+  {
+   "n": "Omori-Dual-Space",
+   "u": "https://github.com/jvdwijk/Omori-Dual-Space",
+   "d": "OMORI on the AYN Thor's two screens: the game on top, a spoiler-safe companion below.",
+   "s": 2,
+   "t": "AI-made game",
+   "ai": true,
    "c": "2026-12-22"
   },
   {
-   "n": "civnet-recomp",
-   "u": "https://github.com/sp00nznet/civnet-recomp",
-   "d": "Sid Meier's CivNet (Win16, 1995) statically recompiled to native C with pcrecomp. Bring your own copy.",
-   "s": 1,
+   "n": "BreathOfFire3PSXRecomp",
+   "u": "https://github.com/rages4calm/BreathOfFire3PSXRecomp",
+   "d": "Breath of Fire III (PlayStation, USA) as a native game for Windows, Linux and Android: widescreen up to 32:9, sharp 3D, smooth motion, touch controls, save stat",
+   "s": 2,
    "t": "recompilation",
-   "c": "2026-11-13"
+   "c": "2026-12-24"
   },
   {
-   "n": "hell2k",
-   "u": "https://github.com/VFansss/hell2k",
-   "d": "Cross-platform recompilation for \"Work Time Fun\" (Baito Hell 2000 in JP) 2005 PSP Game",
-   "s": 1,
+   "n": "FinalFantasyViSNESRecomp",
+   "u": "https://github.com/tamcdonald42/FinalFantasyViSNESRecomp",
+   "d": "Work-in-progress static recompilation of Final Fantasy VI (SNES, Rev 1). No ROM, no generated code.",
+   "s": 2,
    "t": "recompilation",
-   "c": "2026-12-19"
+   "c": "2026-11-17"
   },
   {
-   "n": "Prizrak",
-   "u": "https://github.com/Indr1d-C0ld/Prizrak",
-   "d": "Simulatore di volo della Guerra fredda dal lato sovietico, Fulda 1986: aereo stealth inventato, mondo vivo, difese NATO e del Patto. Pixel art a 960 × 540 e 256",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-15"
-  },
-  {
-   "n": "Eclipse-Saga-Book-Two",
-   "u": "https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two",
-   "d": "Eclipse Saga, Book Two: The Four Dark Suns. A free turn-based RPG in the browser, with 3D battles, spoken story and questions on cybersecurity, maths, science a",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-23"
-  },
-  {
-   "n": "chat-arcade",
-   "u": "https://github.com/zetanicozrepos/chat-arcade",
-   "d": "Ten 3D games that play behind your Claude chat. Send this link to Claude and it installs itself.",
+   "n": "madmans-diary",
+   "u": "https://github.com/tlsfikas-byte/madmans-diary",
+   "d": "A web game based on \"Diary of a Madman\", a 1918 short story by Lu Xun.",
+   "s": 1,
    "t": "AI-made game",
    "ai": true,
    "c": "2026-12-24"
   },
   {
-   "n": "promptplay",
-   "u": "https://github.com/aayushkrm/promptplay",
-   "d": "A curated list of vibe-coded browser games made with Claude, ChatGPT, Codex, Cursor and other AI tools.",
+   "n": "stardew-watch",
+   "u": "https://github.com/AberChiong/stardew-watch",
+   "d": "24/7 Stardew Valley 1.6 dedicated server with an AI co-op host, ALOS idle power-save, and Dashboard v3.0 — Docker all-in-one.",
+   "s": 1,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-25"
+  },
+  {
+   "n": "AB-BP-Cloudflare",
+   "u": "https://github.com/Stinkier/AB-BP-Cloudflare",
+   "d": "Angry Birds & Bad Piggies Showdown, the digital version of AB&BP. Hosted on Cloudflare. Has bonus features like a Nest & Castle Hp tracker, Card designer, and P",
+   "s": 1,
    "t": "AI-made game",
    "ai": true,
    "c": "2026-12-23"
   },
   {
-   "n": "lionsdos",
-   "u": "https://github.com/bastetfurry/lionsdos",
-   "d": "A retro oriented modern DOS",
+   "n": "hatysa",
+   "u": "https://github.com/arithon-f/hatysa",
+   "d": "Unofficial open-source Mac client for Master of Orion (2016). Needs your own copy of the game.",
+   "s": 1,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-23"
+   "c": "2026-12-24"
+  },
+  {
+   "n": "Minicraft-Plus-Android-Port",
+   "u": "https://github.com/Hosameldin-1/Minicraft-Plus-Android-Port",
+   "d": "The Minicraft plus game ported to .apk format for playing on android phone",
+   "s": 1,
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-24"
+  },
+  {
+   "n": "Void",
+   "u": "https://github.com/jacob-dash/Void",
+   "d": "Space grand strategy in the browser: a vibecoded experiment between Stellaris and Crusader Kings III, with a bit of Legend of the Galactic Heroes",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-24"
+  },
+  {
+   "n": "repodig",
+   "u": "https://github.com/just-kanak/repodig",
+   "d": "Turn any git repo into a mining game. Dig through your commits, unearth the files you deleted.",
+   "t": "AI-made game",
+   "ai": true,
+   "c": "2026-12-24"
   }
  ],
  "sources": {
-  "awesome": 3603,
-  "github_search": 917,
+  "awesome": 3595,
+  "github_search": 943,
   "evergamer": 2031
  },
  "history": [
@@ -273,6 +277,12 @@
    "new": 45,
    "newAll": 75,
    "total": 6345
+  },
+  {
+   "date": "2026-12-25",
+   "new": 60,
+   "newAll": 97,
+   "total": 6367
   }
  ]
 }
