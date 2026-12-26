@@ -1,118 +1,116 @@
 {
- "date": "2026-12-25",
- "total": 6367,
- "new": 60,
- "newAll": 97,
- "newAI": 47,
+ "date": "2026-12-26",
+ "total": 6400,
+ "new": 71,
+ "newAll": 127,
+ "newAI": 40,
  "newEverGamer": 0,
  "top": [
   {
    "n": "openQ4",
-   "u": "https://github.com/SLOPGATE/openQ4",
+   "u": "https://github.com/openQ4/openQ4",
    "d": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, ",
-   "s": 266,
+   "s": 267,
    "t": "source port",
    "c": "2026-02-04"
   },
   {
-   "n": "Batman: Arkham Asylum",
-   "u": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp",
-   "d": "Native Android ARM64 port of Batman: Arkham Asylum (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
-   "s": 24,
-   "t": "recompilation",
-   "ai": true,
-   "c": "2026-12-16"
+   "n": "A2 Racer II",
+   "u": "https://github.com/NL-Retro-Decomps/a2racer2-re",
+   "d": "Reverse engineering of A2 Racer II (1998, Windows) and a from-scratch C port for Linux and the browser (WebAssembly). Needs your own copy of the game data.",
+   "s": 12,
+   "t": "decompilation",
+   "c": "2026-10-22"
   },
   {
-   "n": "Omori-Dual-Space",
-   "u": "https://github.com/jvdwijk/Omori-Dual-Space",
-   "d": "OMORI on the AYN Thor's two screens: the game on top, a spoiler-safe companion below.",
+   "n": "spawn-demon-recomp",
+   "u": "https://github.com/artem03r/spawn-demon-recomp",
+   "d": "Native PC port of Spawn: In the Demon's Hand (Dreamcast, USA T1216N) — widescreen, HD Vulkan rendering, twin-stick & mouse aim, 60 FPS.",
+   "s": 4,
+   "t": "recompilation",
+   "c": "2026-12-18"
+  },
+  {
+   "n": "NewLink",
+   "u": "https://github.com/ImRyuma/NewLink",
+   "d": "Stream SteamVR games from a Windows PC to standalone VR headsets (PICO, Meta Quest) over Wi-Fi. Coming soon.",
    "s": 2,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-22"
+   "c": "2026-12-06"
   },
   {
-   "n": "BreathOfFire3PSXRecomp",
-   "u": "https://github.com/rages4calm/BreathOfFire3PSXRecomp",
-   "d": "Breath of Fire III (PlayStation, USA) as a native game for Windows, Linux and Android: widescreen up to 32:9, sharp 3D, smooth motion, touch controls, save stat",
+   "n": "kofxi-united",
+   "u": "https://github.com/LetramChi/kofxi-united",
+   "d": "The King of Fighters XI — byte-matching decompilations of the arcade (Atomiswave) and PS2 versions, and one native Windows port that plays both. No game data in",
    "s": 2,
-   "t": "recompilation",
-   "c": "2026-12-24"
+   "t": "decompilation",
+   "c": "2026-12-25"
   },
   {
-   "n": "FinalFantasyViSNESRecomp",
-   "u": "https://github.com/tamcdonald42/FinalFantasyViSNESRecomp",
-   "d": "Work-in-progress static recompilation of Final Fantasy VI (SNES, Rev 1). No ROM, no generated code.",
+   "n": "colin-mcrae-rally-2-decomp",
+   "u": "https://github.com/FrankTheRagnetto/colin-mcrae-rally-2-decomp",
+   "d": "Colin McRae Rally 2.0 (PS1), fully decompiled: C that compiles back to the same bytes, with real names, a tour of how the game works and a modding guide. Bring ",
    "s": 2,
-   "t": "recompilation",
-   "c": "2026-11-17"
+   "t": "decompilation",
+   "c": "2026-11-24"
   },
   {
-   "n": "madmans-diary",
-   "u": "https://github.com/tlsfikas-byte/madmans-diary",
-   "d": "A web game based on \"Diary of a Madman\", a 1918 short story by Lu Xun.",
+   "n": "AC1",
+   "u": "https://github.com/NeonLightning/AC1Recomp-Unity",
+   "d": "AC1Recomp for Windows and Linux with Unity presentation, Vulkan and OpenGL rendering, and offline setup from your own Armored Core, Project Phantasma and Master",
+   "s": 1,
+   "t": "recompilation",
+   "ai": true,
+   "c": "2026-12-20"
+  },
+  {
+   "n": "Memora-AI",
+   "u": "https://github.com/Stuthi-Prashamshini/Memora-AI",
+   "d": "Memora AI is an AI-assisted, gamified memory-learning platform that combines educational content with interactive matching games, progressive challenges and rew",
    "s": 1,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-24"
+   "c": "2026-12-26"
   },
   {
-   "n": "stardew-watch",
-   "u": "https://github.com/AberChiong/stardew-watch",
-   "d": "24/7 Stardew Valley 1.6 dedicated server with an AI co-op host, ALOS idle power-save, and Dashboard v3.0 — Docker all-in-one.",
+   "n": "isekai-life-restart",
+   "u": "https://github.com/peter322930-wq/isekai-life-restart",
+   "d": "異世界人生重開模擬器 Isekai Life Restart Simulator - browser text game, 5 languages (zh-Hant/zh-Hans/en/ja/ko)",
    "s": 1,
    "t": "AI-made game",
    "ai": true,
    "c": "2026-12-25"
   },
   {
-   "n": "AB-BP-Cloudflare",
-   "u": "https://github.com/Stinkier/AB-BP-Cloudflare",
-   "d": "Angry Birds & Bad Piggies Showdown, the digital version of AB&BP. Hosted on Cloudflare. Has bonus features like a Nest & Castle Hp tracker, Card designer, and P",
+   "n": "istanbul-two-sides",
+   "u": "https://github.com/emnakyz/istanbul-two-sides",
+   "d": "An open-world 3D browser game set across two continents in Istanbul, built with Three.js, TypeScript and Rapier Physics. Explore the city, drive vehicles, cross",
    "s": 1,
    "t": "AI-made game",
    "ai": true,
-   "c": "2026-12-23"
+   "c": "2026-12-25"
   },
   {
-   "n": "hatysa",
-   "u": "https://github.com/arithon-f/hatysa",
-   "d": "Unofficial open-source Mac client for Master of Orion (2016). Needs your own copy of the game.",
+   "n": "hurl-recomp",
+   "u": "https://github.com/sp00nznet/hurl-recomp",
+   "d": "H.U.R.L. (Deep River Publishing, 1995) for DOS, statically recompiled to native C with pcrecomp. Bring your own copy.",
    "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-24"
+   "t": "recompilation",
+   "c": "2026-12-25"
   },
   {
-   "n": "Minicraft-Plus-Android-Port",
-   "u": "https://github.com/Hosameldin-1/Minicraft-Plus-Android-Port",
-   "d": "The Minicraft plus game ported to .apk format for playing on android phone",
+   "n": "vsavpc-port",
+   "u": "https://github.com/enmanueleperezart/vsavpc-port",
+   "d": "Unofficial Vampire Savior (arcade) port for Mac, Windows and Linux, with Team Battle, Survival and Color Edit. Based on cps2recomp and Vampire Savior Arrange. R",
    "s": 1,
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-24"
-  },
-  {
-   "n": "Void",
-   "u": "https://github.com/jacob-dash/Void",
-   "d": "Space grand strategy in the browser: a vibecoded experiment between Stellaris and Crusader Kings III, with a bit of Legend of the Galactic Heroes",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-24"
-  },
-  {
-   "n": "repodig",
-   "u": "https://github.com/just-kanak/repodig",
-   "d": "Turn any git repo into a mining game. Dig through your commits, unearth the files you deleted.",
-   "t": "AI-made game",
-   "ai": true,
-   "c": "2026-12-24"
+   "t": "recompilation",
+   "c": "2026-12-26"
   }
  ],
  "sources": {
-  "awesome": 3595,
-  "github_search": 943,
+  "awesome": 3591,
+  "github_search": 977,
   "evergamer": 2031
  },
  "history": [
@@ -283,6 +281,12 @@
    "new": 60,
    "newAll": 97,
    "total": 6367
+  },
+  {
+   "date": "2026-12-26",
+   "new": 71,
+   "newAll": 127,
+   "total": 6400
   }
  ]
 }
